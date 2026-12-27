@@ -1,0 +1,4543 @@
+{
+  "fetchedAt": "2026-12-27T19:32:01.629307+00:00",
+  "source": "hyperliquid-native",
+  "rankedBy": "allTime",
+  "topN": 10,
+  "traders": [
+    {
+      "rank": 1,
+      "address": "0x5b5d51203a0f9079f8aeb098a6523a13f298c060",
+      "displayName": null,
+      "accountValue": "5178.905349",
+      "pnl": {
+        "day": {
+          "pnl": "1.255394",
+          "roi": "0.0002424641",
+          "vlm": "0.0"
+        },
+        "week": {
+          "pnl": "2.039433",
+          "roi": "0.0003939513",
+          "vlm": "0.0"
+        },
+        "month": {
+          "pnl": "2.401515",
+          "roi": "0.0004639261",
+          "vlm": "0.0"
+        },
+        "allTime": {
+          "pnl": "311249799.1700000167",
+          "roi": "0.9626141598",
+          "vlm": "6649205898.5600004196"
+        }
+      },
+      "openPositions": [],
+      "recentFills": [
+        {
+          "coin": "PURR/USDC",
+          "px": "0.09391",
+          "sz": "0.94442",
+          "side": "A",
+          "time": 1794873600069,
+          "startPosition": "0.94442",
+          "dir": "Spot Dust Conversion",
+          "closedPnl": "0.0",
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "oid": 607558440031,
+          "crossed": true,
+          "fee": "0.0",
+          "tid": 0,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "908.05",
+          "sz": "2.46",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-2.46",
+          "dir": "Close Short",
+          "closedPnl": "1378.990884",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.437825",
+          "tid": 772829757788766,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "908.05",
+          "sz": "5.04",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-7.5",
+          "dir": "Close Short",
+          "closedPnl": "2825.249616",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.897008",
+          "tid": 264524615929194,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "908.05",
+          "sz": "3.06",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-10.56",
+          "dir": "Close Short",
+          "closedPnl": "1715.330124",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.544612",
+          "tid": 287147978321545,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "908.03",
+          "sz": "6.73",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-17.29",
+          "dir": "Close Short",
+          "closedPnl": "3772.739742",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "1.197764",
+          "tid": 866582091427775,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "908.03",
+          "sz": "4.22",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-21.51",
+          "dir": "Close Short",
+          "closedPnl": "2365.670388",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.751049",
+          "tid": 445273819745531,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "908.02",
+          "sz": "2.25",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-23.76",
+          "dir": "Close Short",
+          "closedPnl": "1261.33965",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.400436",
+          "tid": 222552813015561,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "908.01",
+          "sz": "1.46",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-25.22",
+          "dir": "Close Short",
+          "closedPnl": "818.483884",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.259836",
+          "tid": 831175166554443,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "908.01",
+          "sz": "1.1",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-26.32",
+          "dir": "Close Short",
+          "closedPnl": "616.66594",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.195766",
+          "tid": 511154906690369,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "908.0",
+          "sz": "1.8",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-28.12",
+          "dir": "Close Short",
+          "closedPnl": "1009.10772",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.320342",
+          "tid": 1003140844058648,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "907.99",
+          "sz": "8.81",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-36.93",
+          "dir": "Close Short",
+          "closedPnl": "4939.109774",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "1.56788",
+          "tid": 829241230729346,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "907.97",
+          "sz": "5.04",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-41.97",
+          "dir": "Close Short",
+          "closedPnl": "2825.652816",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.896929",
+          "tid": 579671330829975,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "907.97",
+          "sz": "4.22",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-46.19",
+          "dir": "Close Short",
+          "closedPnl": "2365.923588",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.751",
+          "tid": 666838646003265,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "907.92",
+          "sz": "1.46",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-47.65",
+          "dir": "Close Short",
+          "closedPnl": "818.615284",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.25981",
+          "tid": 320328761447220,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "907.92",
+          "sz": "2.29",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-49.94",
+          "dir": "Close Short",
+          "closedPnl": "1283.992466",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.40751",
+          "tid": 721118178469742,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "907.91",
+          "sz": "4.22",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-54.16",
+          "dir": "Close Short",
+          "closedPnl": "2366.176788",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.75095",
+          "tid": 703524692548282,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "907.9",
+          "sz": "0.02",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-54.18",
+          "dir": "Close Short",
+          "closedPnl": "11.214308",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.003558",
+          "tid": 876954459568566,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "907.9",
+          "sz": "5.04",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-59.22",
+          "dir": "Close Short",
+          "closedPnl": "2826.005616",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.896859",
+          "tid": 1119797206396682,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "907.89",
+          "sz": "2.11",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-61.33",
+          "dir": "Close Short",
+          "closedPnl": "1183.130594",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.375466",
+          "tid": 1026236072955418,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "907.89",
+          "sz": "2.24",
+          "side": "B",
+          "time": 1794867912354,
+          "startPosition": "-63.57",
+          "dir": "Close Short",
+          "closedPnl": "1256.024896",
+          "hash": "0xd68de5b3cd047024d8070448f311b101f300fd9968078ef67a5691068c084a0f",
+          "oid": 607501084319,
+          "crossed": true,
+          "fee": "0.3986",
+          "tid": 917531143835688,
+          "feeToken": "USDC",
+          "twapId": null
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "address": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
+      "displayName": null,
+      "accountValue": "583948051.5402519703",
+      "pnl": {
+        "day": {
+          "pnl": "1047967.713296",
+          "roi": "0.0017973958",
+          "vlm": "0.0"
+        },
+        "week": {
+          "pnl": "33102020.2846489996",
+          "roi": "0.059071881",
+          "vlm": "0.0"
+        },
+        "month": {
+          "pnl": "65991569.6225470006",
+          "roi": "0.1173658198",
+          "vlm": "0.0"
+        },
+        "allTime": {
+          "pnl": "285959825.0502520204",
+          "roi": "0.159975734",
+          "vlm": "0.0"
+        }
+      },
+      "openPositions": [],
+      "recentFills": []
+    },
+    {
+      "rank": 3,
+      "address": "0x4ec8fe22a531a96c8a846aaf5cbef73202649a80",
+      "displayName": null,
+      "accountValue": "39600382.3465149999",
+      "pnl": {
+        "day": {
+          "pnl": "0.0",
+          "roi": "0.0",
+          "vlm": "0.0"
+        },
+        "week": {
+          "pnl": "3.866937",
+          "roi": "0.0000000976",
+          "vlm": "0.0"
+        },
+        "month": {
+          "pnl": "0.0",
+          "roi": "0.0",
+          "vlm": "0.0"
+        },
+        "allTime": {
+          "pnl": "259642136.0165149868",
+          "roi": "15409.166016946",
+          "vlm": "15999.34"
+        }
+      },
+      "openPositions": [],
+      "recentFills": [
+        {
+          "coin": "@107",
+          "px": "32.1",
+          "sz": "51.34",
+          "side": "B",
+          "time": 1772701892728,
+          "startPosition": "450.739632",
+          "dir": "Buy",
+          "closedPnl": "0.0",
+          "hash": "0xeadd6015e8e84910ec57043679966302046700fb83eb67e28ea60b68a7ec22fb",
+          "oid": 338985234243,
+          "crossed": false,
+          "fee": "0.020536",
+          "tid": 423803102343195,
+          "feeToken": "HYPE",
+          "twapId": null
+        },
+        {
+          "coin": "@107",
+          "px": "32.1",
+          "sz": "98.42",
+          "side": "B",
+          "time": 1772701892728,
+          "startPosition": "352.359",
+          "dir": "Buy",
+          "closedPnl": "0.0",
+          "hash": "0x853672dfb5c5c41986b0043679966302046500c550c8e2eb28ff1e3274c99e04",
+          "oid": 338985234243,
+          "crossed": false,
+          "fee": "0.039368",
+          "tid": 641160250760094,
+          "feeToken": "HYPE",
+          "twapId": null
+        },
+        {
+          "coin": "@107",
+          "px": "32.1",
+          "sz": "66.05",
+          "side": "B",
+          "time": 1772701892728,
+          "startPosition": "286.33542",
+          "dir": "Buy",
+          "closedPnl": "0.0",
+          "hash": "0xd262fc449c34819dd3dc0436799663020464002a3737a06f762ba7975b385b88",
+          "oid": 338985234243,
+          "crossed": false,
+          "fee": "0.02642",
+          "tid": 1059612898543888,
+          "feeToken": "HYPE",
+          "twapId": null
+        },
+        {
+          "coin": "@107",
+          "px": "31.67",
+          "sz": "19.35",
+          "side": "B",
+          "time": 1772700561026,
+          "startPosition": "266.99316",
+          "dir": "Buy",
+          "closedPnl": "0.0",
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "oid": 338968306442,
+          "crossed": false,
+          "fee": "0.00774",
+          "tid": 853264162353274,
+          "feeToken": "HYPE",
+          "twapId": null
+        },
+        {
+          "coin": "@107",
+          "px": "31.67",
+          "sz": "0.46",
+          "side": "B",
+          "time": 1772700551040,
+          "startPosition": "266.533344",
+          "dir": "Buy",
+          "closedPnl": "0.0",
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "oid": 338968306442,
+          "crossed": false,
+          "fee": "0.000184",
+          "tid": 30553903443926,
+          "feeToken": "HYPE",
+          "twapId": null
+        },
+        {
+          "coin": "@107",
+          "px": "31.67",
+          "sz": "66.66",
+          "side": "B",
+          "time": 1772700549200,
+          "startPosition": "199.900008",
+          "dir": "Buy",
+          "closedPnl": "0.0",
+          "hash": "0x4d6b6c43894052984ee5043679561d020a3b00292443716af134179648442c82",
+          "oid": 338968306442,
+          "crossed": false,
+          "fee": "0.026664",
+          "tid": 133716743161082,
+          "feeToken": "HYPE",
+          "twapId": null
+        },
+        {
+          "coin": "@107",
+          "px": "31.67",
+          "sz": "66.66",
+          "side": "B",
+          "time": 1772700548795,
+          "startPosition": "133.266672",
+          "dir": "Buy",
+          "closedPnl": "0.0",
+          "hash": "0xe47d2ccf5aec6531e5f6043679561802053e00b4f5ef84038845d82219e03f1c",
+          "oid": 338968306442,
+          "crossed": false,
+          "fee": "0.026664",
+          "tid": 551298966859144,
+          "feeToken": "HYPE",
+          "twapId": null
+        },
+        {
+          "coin": "@107",
+          "px": "31.67",
+          "sz": "66.66",
+          "side": "B",
+          "time": 1772700548795,
+          "startPosition": "66.633336",
+          "dir": "Buy",
+          "closedPnl": "0.0",
+          "hash": "0x31a9b634415b22b63323043679561802053d0019dc5e4188d5726187005efca0",
+          "oid": 338968306442,
+          "crossed": false,
+          "fee": "0.026664",
+          "tid": 375109560450531,
+          "feeToken": "HYPE",
+          "twapId": null
+        },
+        {
+          "coin": "@107",
+          "px": "31.67",
+          "sz": "66.66",
+          "side": "B",
+          "time": 1772700548663,
+          "startPosition": "0.0",
+          "dir": "Buy",
+          "closedPnl": "0.0",
+          "hash": "0x032d797f82ae2a3604a70436795617020adf00651da14908a6f624d241a20420",
+          "oid": 338968306442,
+          "crossed": false,
+          "fee": "0.026664",
+          "tid": 364904394210374,
+          "feeToken": "HYPE",
+          "twapId": null
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "address": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+      "displayName": null,
+      "accountValue": "81987524.4201600105",
+      "pnl": {
+        "day": {
+          "pnl": "-1270185.9365940001",
+          "roi": "-0.0149303465",
+          "vlm": "212786826.2599999905"
+        },
+        "week": {
+          "pnl": "-2099586.3876060001",
+          "roi": "-0.0243851125",
+          "vlm": "3168301690.4600000381"
+        },
+        "month": {
+          "pnl": "9069854.0089119989",
+          "roi": "0.1031367722",
+          "vlm": "16921871222.2600002289"
+        },
+        "allTime": {
+          "pnl": "242030871.5901599824",
+          "roi": "2.3972976918",
+          "vlm": "348426450863.4100341797"
+        }
+      },
+      "openPositions": [
+        {
+          "coin": "BTC",
+          "szi": "-641.84896",
+          "entryPx": "49798.1",
+          "positionValue": "32234296.6201599985",
+          "unrealizedPnl": "-271406.621508",
+          "returnOnEquity": "-0.1698260836",
+          "leverage": {
+            "type": "cross",
+            "value": 20
+          },
+          "liquidationPx": "97115.2721447553"
+        },
+        {
+          "coin": "ETH",
+          "szi": "-6323.1514",
+          "entryPx": "1594.27",
+          "positionValue": "10180273.7540000007",
+          "unrealizedPnl": "-99444.759918",
+          "returnOnEquity": "-0.1479711043",
+          "leverage": {
+            "type": "cross",
+            "value": 15
+          },
+          "liquidationPx": "6335.1317336646"
+        },
+        {
+          "coin": "ATOM",
+          "szi": "-12122.12",
+          "entryPx": "0.9521",
+          "positionValue": "11389.943952",
+          "unrealizedPnl": "152.300277",
+          "returnOnEquity": "0.0659751579",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "2286.4142532218"
+        },
+        {
+          "coin": "SOL",
+          "szi": "-262274.23",
+          "entryPx": "59.805",
+          "positionValue": "16065870.23288",
+          "unrealizedPnl": "-380540.650911",
+          "returnOnEquity": "-0.4852185591",
+          "leverage": {
+            "type": "cross",
+            "value": 20
+          },
+          "liquidationPx": "174.6181795211"
+        },
+        {
+          "coin": "AVAX",
+          "szi": "-34200.16",
+          "entryPx": "5.8753",
+          "positionValue": "199164.63176",
+          "unrealizedPnl": "1772.075447",
+          "returnOnEquity": "0.0881907279",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "842.2182997494"
+        },
+        {
+          "coin": "BNB",
+          "szi": "-353.725",
+          "entryPx": "466.992",
+          "positionValue": "167051.937125",
+          "unrealizedPnl": "-1865.039011",
+          "returnOnEquity": "-0.0564523892",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "79159.2912769293"
+        },
+        {
+          "coin": "LTC",
+          "szi": "-26723.16",
+          "entryPx": "42.2898",
+          "positionValue": "1140063.4519199999",
+          "unrealizedPnl": "-9945.004291",
+          "returnOnEquity": "-0.0879996633",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "1111.4752633419"
+        },
+        {
+          "coin": "ARB",
+          "szi": "324845.1",
+          "entryPx": "0.1052",
+          "positionValue": "33949.561401",
+          "unrealizedPnl": "-224.858714",
+          "returnOnEquity": "-0.0657973751",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "DOGE",
+          "szi": "-42765016.0",
+          "entryPx": "0.049041",
+          "positionValue": "2100104.4057280002",
+          "unrealizedPnl": "-2825.49569",
+          "returnOnEquity": "-0.0134721981",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "0.7159715321"
+        },
+        {
+          "coin": "INJ",
+          "szi": "-0.4",
+          "entryPx": "7.83",
+          "positionValue": "2.06744",
+          "unrealizedPnl": "1.06456",
+          "returnOnEquity": "1.6994891443",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "72560190.415371418"
+        },
+        {
+          "coin": "SUI",
+          "szi": "526340.2",
+          "entryPx": "0.57306",
+          "positionValue": "303314.067054",
+          "unrealizedPnl": "1686.292811",
+          "returnOnEquity": "0.0559064169",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "kPEPE",
+          "szi": "-164204998.0",
+          "entryPx": "0.003871",
+          "positionValue": "631039.807314",
+          "unrealizedPnl": "4650.495864",
+          "returnOnEquity": "0.0731566274",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "0.1779254313"
+        },
+        {
+          "coin": "CRV",
+          "szi": "-3023502.0",
+          "entryPx": "0.13477",
+          "positionValue": "413403.42846",
+          "unrealizedPnl": "-5917.540972",
+          "returnOnEquity": "-0.1452207586",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "9.5943383785"
+        },
+        {
+          "coin": "LDO",
+          "szi": "-1208448.0",
+          "entryPx": "0.21087",
+          "positionValue": "267719.56992",
+          "unrealizedPnl": "-12882.81608",
+          "returnOnEquity": "-0.2527660529",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "23.1474731004"
+        },
+        {
+          "coin": "LINK",
+          "szi": "12200.9",
+          "entryPx": "7.8562",
+          "positionValue": "97069.14031",
+          "unrealizedPnl": "1216.383726",
+          "returnOnEquity": "0.1269012775",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "STX",
+          "szi": "-4.1",
+          "entryPx": "0.6031",
+          "positionValue": "0.741731",
+          "unrealizedPnl": "1.730979",
+          "returnOnEquity": "3.50016581",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "6757267.9865960097"
+        },
+        {
+          "coin": "SNX",
+          "szi": "700498.3",
+          "entryPx": "0.13282",
+          "positionValue": "82063.375845",
+          "unrealizedPnl": "-10977.351584",
+          "returnOnEquity": "-0.3539531092",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "XRP",
+          "szi": "-645175.0",
+          "entryPx": "0.804598",
+          "positionValue": "520985.26425",
+          "unrealizedPnl": "-1878.126627",
+          "returnOnEquity": "-0.0361799423",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "46.8910971586"
+        },
+        {
+          "coin": "BCH",
+          "szi": "-862.544",
+          "entryPx": "182.44",
+          "positionValue": "163270.95376",
+          "unrealizedPnl": "-5908.038109",
+          "returnOnEquity": "-0.3754403053",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "33354.5169396281"
+        },
+        {
+          "coin": "APT",
+          "szi": "14467.63",
+          "entryPx": "0.3438",
+          "positionValue": "5000.012928",
+          "unrealizedPnl": "25.443466",
+          "returnOnEquity": "0.0511470715",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "AAVE",
+          "szi": "-1955.13",
+          "entryPx": "94.4601",
+          "positionValue": "187764.81981",
+          "unrealizedPnl": "-3083.038731",
+          "returnOnEquity": "-0.1669378925",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "14726.9588046198"
+        },
+        {
+          "coin": "WLD",
+          "szi": "1127075.8",
+          "entryPx": "0.24404",
+          "positionValue": "288046.762206",
+          "unrealizedPnl": "12989.717325",
+          "returnOnEquity": "0.4722553945",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "TRX",
+          "szi": "3115288.0",
+          "entryPx": "0.280767",
+          "positionValue": "892311.94184",
+          "unrealizedPnl": "17639.295384",
+          "returnOnEquity": "0.2016673947",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "kSHIB",
+          "szi": "-584.0",
+          "entryPx": "0.014599",
+          "positionValue": "1.882816",
+          "unrealizedPnl": "6.643",
+          "returnOnEquity": "7.7916295637",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "47673.2250632005"
+        },
+        {
+          "coin": "UNI",
+          "szi": "-189027.1",
+          "entryPx": "4.25949",
+          "positionValue": "879240.6529400001",
+          "unrealizedPnl": "-74081.46252",
+          "returnOnEquity": "-0.9200846665",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "155.8145053335"
+        },
+        {
+          "coin": "SEI",
+          "szi": "-3336105.0",
+          "entryPx": "0.031",
+          "positionValue": "101297.49222",
+          "unrealizedPnl": "2123.621938",
+          "returnOnEquity": "0.102668684",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "8.3348981808"
+        },
+        {
+          "coin": "ZRO",
+          "szi": "100947.2",
+          "entryPx": "0.64439",
+          "positionValue": "63053.640064",
+          "unrealizedPnl": "-1996.725394",
+          "returnOnEquity": "-0.1534753402",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "TIA",
+          "szi": "-2195508.8999999999",
+          "entryPx": "0.24807",
+          "positionValue": "532476.773517",
+          "unrealizedPnl": "12177.222097",
+          "returnOnEquity": "0.1117886052",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "12.8613802371"
+        },
+        {
+          "coin": "ADA",
+          "szi": "-2322069.0",
+          "entryPx": "0.128387",
+          "positionValue": "294461.56989",
+          "unrealizedPnl": "3662.567029",
+          "returnOnEquity": "0.1228537571",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "12.4436293088"
+        },
+        {
+          "coin": "NEAR",
+          "szi": "-142048.3",
+          "entryPx": "2.22634",
+          "positionValue": "319452.42187",
+          "unrealizedPnl": "-3204.60675",
+          "returnOnEquity": "-0.1013321388",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "203.5844200152"
+        },
+        {
+          "coin": "PYTH",
+          "szi": "451280.0",
+          "entryPx": "0.040105",
+          "positionValue": "18233.9684",
+          "unrealizedPnl": "135.095311",
+          "returnOnEquity": "0.0373214703",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "kBONK",
+          "szi": "-192159991.0",
+          "entryPx": "0.001954",
+          "positionValue": "374327.662468",
+          "unrealizedPnl": "1214.186563",
+          "returnOnEquity": "0.0323315914",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "0.1507660441"
+        },
+        {
+          "coin": "JUP",
+          "szi": "1817869.0",
+          "entryPx": "0.199299",
+          "positionValue": "363955.55249",
+          "unrealizedPnl": "1654.513074",
+          "returnOnEquity": "0.0228334023",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "WIF",
+          "szi": "-1185971.0",
+          "entryPx": "0.12468",
+          "positionValue": "134624.312094",
+          "unrealizedPnl": "13243.06843",
+          "returnOnEquity": "0.447802226",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "23.4739486171"
+        },
+        {
+          "coin": "ONDO",
+          "szi": "-1315937.0",
+          "entryPx": "0.163738",
+          "positionValue": "205312.49074",
+          "unrealizedPnl": "10157.504966",
+          "returnOnEquity": "0.4714115732",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "21.3058389151"
+        },
+        {
+          "coin": "STRK",
+          "szi": "-514711.3",
+          "entryPx": "0.06219",
+          "positionValue": "31757.68721",
+          "unrealizedPnl": "257.075425",
+          "returnOnEquity": "0.0240897077",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "53.8875981361"
+        },
+        {
+          "coin": "TAO",
+          "szi": "-7777.919",
+          "entryPx": "167.073",
+          "positionValue": "1465437.7187900001",
+          "unrealizedPnl": "-165956.110443",
+          "returnOnEquity": "-0.6385473614",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "3750.3907821749"
+        },
+        {
+          "coin": "kFLOKI",
+          "szi": "-3616542.0",
+          "entryPx": "0.015266",
+          "positionValue": "55231.829424",
+          "unrealizedPnl": "-19.492145",
+          "returnOnEquity": "-0.0017651983",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "7.6758488724"
+        },
+        {
+          "coin": "BOME",
+          "szi": "-5093.0",
+          "entryPx": "0.000572",
+          "positionValue": "2.205269",
+          "unrealizedPnl": "0.712719",
+          "returnOnEquity": "0.7327504431",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "5128.9355770874"
+        },
+        {
+          "coin": "ETHFI",
+          "szi": "9.0",
+          "entryPx": "1.1562",
+          "positionValue": "3.15135",
+          "unrealizedPnl": "-7.25445",
+          "returnOnEquity": "-3.4857723577",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "ENA",
+          "szi": "-15187183.0",
+          "entryPx": "0.121677",
+          "positionValue": "1996962.69267",
+          "unrealizedPnl": "-149024.595674",
+          "returnOnEquity": "-0.4032185816",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "2.0095945755"
+        },
+        {
+          "coin": "POPCAT",
+          "szi": "-3764397.0",
+          "entryPx": "0.0246",
+          "positionValue": "86995.21467",
+          "unrealizedPnl": "5609.91076",
+          "returnOnEquity": "0.1817365097",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "6.9622470487"
+        },
+        {
+          "coin": "EIGEN",
+          "szi": "-2448734.6299999999",
+          "entryPx": "0.0771",
+          "positionValue": "171166.550637",
+          "unrealizedPnl": "17776.416385",
+          "returnOnEquity": "0.4704175198",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "11.3838242055"
+        },
+        {
+          "coin": "TURBO",
+          "szi": "853.0",
+          "entryPx": "0.002621",
+          "positionValue": "0.39238",
+          "unrealizedPnl": "-1.843333",
+          "returnOnEquity": "-2.4734834033",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "GOAT",
+          "szi": "234.0",
+          "entryPx": "0.046428",
+          "positionValue": "2.376738",
+          "unrealizedPnl": "-8.487414",
+          "returnOnEquity": "-2.3436934608",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "MOODENG",
+          "szi": "245.0",
+          "entryPx": "0.094647",
+          "positionValue": "5.90646",
+          "unrealizedPnl": "-17.282055",
+          "returnOnEquity": "-2.2358553361",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "GRASS",
+          "szi": "-150657.7",
+          "entryPx": "0.31701",
+          "positionValue": "48540.404363",
+          "unrealizedPnl": "-779.50174",
+          "returnOnEquity": "-0.0489627518",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "173.7064026147"
+        },
+        {
+          "coin": "PURR",
+          "szi": "121.0",
+          "entryPx": "0.087038",
+          "positionValue": "9.389358",
+          "unrealizedPnl": "-1.142328",
+          "returnOnEquity": "-0.325397472",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "XLM",
+          "szi": "893967.0",
+          "entryPx": "0.116674",
+          "positionValue": "103105.683945",
+          "unrealizedPnl": "-1197.56447",
+          "returnOnEquity": "-0.0574078223",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "HYPE",
+          "szi": "-37739.3",
+          "entryPx": "69.651",
+          "positionValue": "2660771.6072",
+          "unrealizedPnl": "-32190.783015",
+          "returnOnEquity": "-0.0367393493",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "825.4979916331"
+        },
+        {
+          "coin": "ME",
+          "szi": "2.1",
+          "entryPx": "1.5",
+          "positionValue": "0.061908",
+          "unrealizedPnl": "-3.088092",
+          "returnOnEquity": "-2.94104",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "VIRTUAL",
+          "szi": "-1847957.1000000001",
+          "entryPx": "0.29982",
+          "positionValue": "593397.5043809999",
+          "unrealizedPnl": "-39341.468382",
+          "returnOnEquity": "-0.3550314934",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "15.3132318427"
+        },
+        {
+          "coin": "PENGU",
+          "szi": "-73245803.0",
+          "entryPx": "0.003295",
+          "positionValue": "240172.988037",
+          "unrealizedPnl": "1196.095424",
+          "returnOnEquity": "0.0247773121",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "0.3815231706"
+        },
+        {
+          "coin": "USUAL",
+          "szi": "17.7",
+          "entryPx": "0.15174",
+          "positionValue": "0.177354",
+          "unrealizedPnl": "-2.508444",
+          "returnOnEquity": "-2.8018979834",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "FARTCOIN",
+          "szi": "-656858.6",
+          "entryPx": "0.06618",
+          "positionValue": "44705.796316",
+          "unrealizedPnl": "-1230.540004",
+          "returnOnEquity": "-0.0849131282",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "42.245779837"
+        },
+        {
+          "coin": "AIXBT",
+          "szi": "-2006134.0",
+          "entryPx": "0.010827",
+          "positionValue": "21495.72581",
+          "unrealizedPnl": "224.938",
+          "returnOnEquity": "0.031067835",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "13.0316132495"
+        },
+        {
+          "coin": "SPX",
+          "szi": "-1197075.3999999999",
+          "entryPx": "0.25474",
+          "positionValue": "333756.592274",
+          "unrealizedPnl": "-28811.55506",
+          "returnOnEquity": "-0.472405705",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "23.4225468133"
+        },
+        {
+          "coin": "MORPHO",
+          "szi": "-29376.6",
+          "entryPx": "1.57323",
+          "positionValue": "46097.76072",
+          "unrealizedPnl": "118.405392",
+          "returnOnEquity": "0.012809954",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "944.6598913432"
+        },
+        {
+          "coin": "TRUMP",
+          "szi": "197105.3",
+          "entryPx": "0.76493",
+          "positionValue": "148351.304045",
+          "unrealizedPnl": "-2421.086068",
+          "returnOnEquity": "-0.1605788743",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "MELANIA",
+          "szi": "3212380.7000000002",
+          "entryPx": "0.04796",
+          "positionValue": "138646.351012",
+          "unrealizedPnl": "-15421.95831",
+          "returnOnEquity": "-0.3002945585",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "VVV",
+          "szi": "-36562.62",
+          "entryPx": "32.8652",
+          "positionValue": "1201740.19416",
+          "unrealizedPnl": "-100.013694",
+          "returnOnEquity": "-0.000249693",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "747.3044022282"
+        },
+        {
+          "coin": "BERA",
+          "szi": "36.9",
+          "entryPx": "0.2609",
+          "positionValue": "2.530602",
+          "unrealizedPnl": "-7.096866",
+          "returnOnEquity": "-3.6857385556",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "LAYER",
+          "szi": "6.0",
+          "entryPx": "1.141",
+          "positionValue": "0.2139",
+          "unrealizedPnl": "-6.6321",
+          "returnOnEquity": "-2.906266433",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "KAITO",
+          "szi": "25.0",
+          "entryPx": "0.34043",
+          "positionValue": "2.75975",
+          "unrealizedPnl": "-5.751",
+          "returnOnEquity": "-3.378668155",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "PAXG",
+          "szi": "110.529",
+          "entryPx": "3645.701",
+          "positionValue": "401142.8997",
+          "unrealizedPnl": "-1812.8571",
+          "returnOnEquity": "-0.0224944931",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "ZORA",
+          "szi": "139.0",
+          "entryPx": "0.026761",
+          "positionValue": "0.519443",
+          "unrealizedPnl": "-3.200379",
+          "returnOnEquity": "-2.5810743095",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "SOPH",
+          "szi": "112.0",
+          "entryPx": "0.053636",
+          "positionValue": "0.062832",
+          "unrealizedPnl": "-5.944494",
+          "returnOnEquity": "-2.9686223122",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "PUMP",
+          "szi": "-1655347930.0",
+          "entryPx": "0.002859",
+          "positionValue": "5634804.35372",
+          "unrealizedPnl": "-900595.647471",
+          "returnOnEquity": "-0.5706945152",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "0.0205349976"
+        },
+        {
+          "coin": "XPL",
+          "szi": "-34287001.0",
+          "entryPx": "0.024471",
+          "positionValue": "827859.639145",
+          "unrealizedPnl": "11204.575984",
+          "returnOnEquity": "0.0667682865",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "0.8321712839"
+        },
+        {
+          "coin": "WLFI",
+          "szi": "-1545052.0",
+          "entryPx": "0.00661",
+          "positionValue": "10239.059604",
+          "unrealizedPnl": "-24.850421",
+          "returnOnEquity": "-0.0121646329",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "17.9379315796"
+        },
+        {
+          "coin": "ASTER",
+          "szi": "-1238382.0",
+          "entryPx": "0.424539",
+          "positionValue": "494609.7708",
+          "unrealizedPnl": "31132.343474",
+          "returnOnEquity": "0.1776479911",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "22.7711705872"
+        },
+        {
+          "coin": "AVNT",
+          "szi": "-2726342.0",
+          "entryPx": "0.052237",
+          "positionValue": "142925.753008",
+          "unrealizedPnl": "-509.307441",
+          "returnOnEquity": "-0.0178809209",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "10.2143178502"
+        },
+        {
+          "coin": "STBL",
+          "szi": "-409045.0",
+          "entryPx": "0.013807",
+          "positionValue": "5527.01604",
+          "unrealizedPnl": "120.880047",
+          "returnOnEquity": "0.0642080051",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "63.8736415428"
+        },
+        {
+          "coin": "0G",
+          "szi": "3.0",
+          "entryPx": "1.8125",
+          "positionValue": "0.209007",
+          "unrealizedPnl": "-5.228493",
+          "returnOnEquity": "-2.8846857931",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "2Z",
+          "szi": "2458680.0",
+          "entryPx": "0.0135",
+          "positionValue": "31643.2116",
+          "unrealizedPnl": "-1548.976188",
+          "returnOnEquity": "-0.1400006711",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "ZEC",
+          "szi": "-6376.95",
+          "entryPx": "815.9103",
+          "positionValue": "5270549.1749999998",
+          "unrealizedPnl": "-67529.574795",
+          "returnOnEquity": "-0.0648945997",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "5276.0124621266"
+        },
+        {
+          "coin": "MON",
+          "szi": "12326403.0",
+          "entryPx": "0.008774",
+          "positionValue": "113883.637317",
+          "unrealizedPnl": "5731.378657",
+          "returnOnEquity": "0.1589808311",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "MET",
+          "szi": "-1967353.0",
+          "entryPx": "0.160812",
+          "positionValue": "321170.37725",
+          "unrealizedPnl": "-4794.945264",
+          "returnOnEquity": "-0.0454676133",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "13.4408197543"
+        },
+        {
+          "coin": "LIT",
+          "szi": "-352904.0",
+          "entryPx": "2.50445",
+          "positionValue": "960639.9784",
+          "unrealizedPnl": "-76809.276428",
+          "returnOnEquity": "-0.2607148957",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "81.2272968901"
+        },
+        {
+          "coin": "CHIP",
+          "szi": "132.0",
+          "entryPx": "0.03071",
+          "positionValue": "2.644092",
+          "unrealizedPnl": "-1.409628",
+          "returnOnEquity": "-1.0432106806",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "GRAM",
+          "szi": "-141252.0",
+          "entryPx": "0.729385",
+          "positionValue": "103438.8396",
+          "unrealizedPnl": "-411.692249",
+          "returnOnEquity": "-0.0199797946",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "196.8696856888"
+        },
+        {
+          "coin": "CASHCAT",
+          "szi": "-14726346.0",
+          "entryPx": "0.048994",
+          "positionValue": "748819.967754",
+          "unrealizedPnl": "-27304.357327",
+          "returnOnEquity": "-0.113529175",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "1.8246540355"
+        },
+        {
+          "coin": "PONS",
+          "szi": "-807514.0",
+          "entryPx": "0.131416",
+          "positionValue": "101334.93186",
+          "unrealizedPnl": "4786.123021",
+          "returnOnEquity": "0.1353017936",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "32.4737424004"
+        },
+        {
+          "coin": "USELESS",
+          "szi": "116685.0",
+          "entryPx": "0.125025",
+          "positionValue": "14222.26791",
+          "unrealizedPnl": "-366.285958",
+          "returnOnEquity": "-0.07532329",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        }
+      ],
+      "recentFills": [
+        {
+          "coin": "XRP",
+          "px": "0.80767",
+          "sz": "61.0",
+          "side": "B",
+          "time": 1798399914489,
+          "startPosition": "-645236.0",
+          "dir": "Close Short",
+          "closedPnl": "-0.187392",
+          "hash": "0xef6b32715a29162df0e4044be780e50191004a56f52c34ff9333ddc4192cf018",
+          "oid": 643919645222,
+          "crossed": false,
+          "fee": "-0.001478",
+          "tid": 101103056158900,
+          "cloid": "0x30875669835607040ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "BTC",
+          "px": "50227.0",
+          "sz": "0.11551",
+          "side": "B",
+          "time": 1798399910592,
+          "startPosition": "-641.96447",
+          "dir": "Close Short",
+          "closedPnl": "-49.542239",
+          "hash": "0xdb8b05377a46ad7bdd04044be780b3015d001d1d1549cc4d7f53b08a394a8766",
+          "oid": 643919527000,
+          "crossed": false,
+          "fee": "-0.174051",
+          "tid": 580035336583858,
+          "cloid": "0x30875669832296192ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "826.49",
+          "sz": "0.38",
+          "side": "A",
+          "time": 1798399909742,
+          "startPosition": "-6376.57",
+          "dir": "Open Short",
+          "closedPnl": "0.0",
+          "hash": "0x72aaf78beab946447424044be780a601fd000f7185bc65161673a2dea9bd202f",
+          "oid": 643919648559,
+          "crossed": false,
+          "fee": "-0.009421",
+          "tid": 860668074061990,
+          "cloid": "0x30875669835731968ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "BTC",
+          "px": "50227.0",
+          "sz": "0.00026",
+          "side": "B",
+          "time": 1798399909057,
+          "startPosition": "-641.96473",
+          "dir": "Close Short",
+          "closedPnl": "-0.111514",
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "oid": 643919527000,
+          "crossed": false,
+          "fee": "-0.000391",
+          "tid": 705874639499447,
+          "cloid": "0x30875669832296192ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "BTC",
+          "px": "50227.0",
+          "sz": "0.00023",
+          "side": "B",
+          "time": 1798399908650,
+          "startPosition": "-641.96496",
+          "dir": "Close Short",
+          "closedPnl": "-0.098647",
+          "hash": "0x873e361cb1fb880988b7044be780990192004e024cfea6db2b06e16f70ff61f4",
+          "oid": 643919527000,
+          "crossed": false,
+          "fee": "-0.000346",
+          "tid": 1080279133525669,
+          "cloid": "0x30875669832296192ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "CASHCAT",
+          "px": "0.050849",
+          "sz": "2917.0",
+          "side": "A",
+          "time": 1798399907972,
+          "startPosition": "-14723429.0",
+          "dir": "Open Short",
+          "closedPnl": "0.0",
+          "hash": "0x0c7a1a0c4113ef040df3044be7809201b70031f1dc170dd6b042c55f0017c8ee",
+          "oid": 643919618466,
+          "crossed": false,
+          "fee": "-0.004449",
+          "tid": 752603143511458,
+          "cloid": "0x30875669834472448ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "CASHCAT",
+          "px": "0.050849",
+          "sz": "2003.0",
+          "side": "A",
+          "time": 1798399907972,
+          "startPosition": "-14721426.0",
+          "dir": "Open Short",
+          "closedPnl": "0.0",
+          "hash": "0x8e58c904c14da2998fd2044be7809201b200e0ea5c40c16b3221745780417c84",
+          "oid": 643919618466,
+          "crossed": false,
+          "fee": "-0.003055",
+          "tid": 526282689513907,
+          "cloid": "0x30875669834472448ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:SPCX",
+          "px": "155.48",
+          "sz": "3.31",
+          "side": "A",
+          "time": 1798399907031,
+          "startPosition": "-2834.87",
+          "dir": "Open Short",
+          "closedPnl": "0.0",
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "oid": 643919052420,
+          "crossed": false,
+          "fee": "-0.001543",
+          "tid": 141018088174972,
+          "cloid": "0x30875591577544192ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "BTC",
+          "px": "50227.0",
+          "sz": "0.00342",
+          "side": "B",
+          "time": 1798399906516,
+          "startPosition": "-641.96838",
+          "dir": "Close Short",
+          "closedPnl": "-1.466838",
+          "hash": "0xe9c8cbcc34928d93eb42044be7807c02039d00b1cf95ac658d91771ef396677e",
+          "oid": 643919527000,
+          "crossed": false,
+          "fee": "-0.005153",
+          "tid": 281166800422762,
+          "cloid": "0x30875669832296192ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "NEAR",
+          "px": "2.25",
+          "sz": "444.8",
+          "side": "A",
+          "time": 1798399905158,
+          "startPosition": "-141158.7",
+          "dir": "Open Short",
+          "closedPnl": "0.0",
+          "hash": "0x94eeba6b3ad0f34e9668044be780680201050050d5d4122038b765bdf9d4cd39",
+          "oid": 643919630967,
+          "crossed": false,
+          "fee": "-0.030024",
+          "tid": 422424859765300,
+          "cloid": "0x30875669834961664ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "PONS",
+          "px": "0.12532",
+          "sz": "87.0",
+          "side": "B",
+          "time": 1798399897422,
+          "startPosition": "-807601.0",
+          "dir": "Close Short",
+          "closedPnl": "0.530352",
+          "hash": "0x52977ed22a1639e85411044be77ff60201d300b7c51958baf6602a24e91a13d2",
+          "oid": 643919596458,
+          "crossed": true,
+          "fee": "0.001984",
+          "tid": 888374847951576,
+          "cloid": "0x30874917632238848ff22fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "GRAM",
+          "px": "0.73207",
+          "sz": "1811.0",
+          "side": "B",
+          "time": 1798399895100,
+          "startPosition": "-143063.0",
+          "dir": "Close Short",
+          "closedPnl": "-4.862535",
+          "hash": "0x94a6fe1b3460a3289620044be77fdb0187001600cf63c1fa386fa96df3647d13",
+          "oid": 643919546014,
+          "crossed": false,
+          "fee": "-0.039773",
+          "tid": 1070536589184923,
+          "cloid": "0x30875669832651008ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "USELESS",
+          "px": "0.12192",
+          "sz": "91.0",
+          "side": "A",
+          "time": 1798399893569,
+          "startPosition": "116776.0",
+          "dir": "Close Long",
+          "closedPnl": "-0.282555",
+          "hash": "0x041ed82e93e64ed20598044be77fc902011900142ee96da4a7e7838152ea28bc",
+          "oid": 643919576822,
+          "crossed": true,
+          "fee": "0.002019",
+          "tid": 262437325649193,
+          "cloid": "0x30874917632238336ff22fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:ANT",
+          "px": "157.12",
+          "sz": "6.36",
+          "side": "B",
+          "time": 1798399891137,
+          "startPosition": "-3035.86",
+          "dir": "Close Short",
+          "closedPnl": "0.90948",
+          "hash": "0xdedb447b1cd7b264e055044be77faa02045b0060b7dad13682a3efcddbdb8c4f",
+          "oid": 643919518230,
+          "crossed": false,
+          "fee": "-0.002997",
+          "tid": 267496268666482,
+          "cloid": "0x5200135252905234552f391fffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "HYPE",
+          "px": "70.479",
+          "sz": "7.09",
+          "side": "B",
+          "time": 1798399891052,
+          "startPosition": "-37746.39",
+          "dir": "Close Short",
+          "closedPnl": "-5.87052",
+          "hash": "0xc51c730418cd70a1c696044be77fa902013700e9b3c08f7368e51e56d7c14a8c",
+          "oid": 643919522891,
+          "crossed": false,
+          "fee": "-0.01499",
+          "tid": 82380261570504,
+          "cloid": "0x30875669832240128ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "VVV",
+          "px": "32.864",
+          "sz": "8.96",
+          "side": "A",
+          "time": 1798399890111,
+          "startPosition": "-36553.66",
+          "dir": "Open Short",
+          "closedPnl": "0.0",
+          "hash": "0x959975e715a501669713044be77f9d02017100ccb0a8203839622139d4a8db51",
+          "oid": 643919560457,
+          "crossed": true,
+          "fee": "0.053591",
+          "tid": 781780816335995,
+          "cloid": "0x30874917632236544ff21fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@142",
+          "px": "50207.0",
+          "sz": "0.00098",
+          "side": "B",
+          "time": 1798399889507,
+          "startPosition": "149.6137436975",
+          "dir": "Buy",
+          "closedPnl": "0.0",
+          "hash": "0x3be71cab4a50bfdb3d60044be77f9502021c0090e553deaddfafc7fe095499c5",
+          "oid": 643919557397,
+          "crossed": true,
+          "fee": "0.0000002057",
+          "tid": 662451196924156,
+          "cloid": "0x30874920726752256ff22fffffffffff",
+          "feeToken": "UBTC",
+          "twapId": null
+        },
+        {
+          "coin": "@107",
+          "px": "70.53",
+          "sz": "0.53",
+          "side": "A",
+          "time": 1798399887514,
+          "startPosition": "26074.47780398",
+          "dir": "Sell",
+          "closedPnl": "0.57726811",
+          "hash": "0xd4894bacb48048afd603044be77f7f01a50063924f8367817851f6ff7384229a",
+          "oid": 643919534614,
+          "crossed": false,
+          "fee": "-0.00001589",
+          "tid": 334329988363527,
+          "cloid": "0x30875648196013568ff10fffffffffff",
+          "feeToken": "HYPE",
+          "twapId": null
+        },
+        {
+          "coin": "NEAR",
+          "px": "2.2492",
+          "sz": "150.6",
+          "side": "A",
+          "time": 1798399881294,
+          "startPosition": "-141008.1",
+          "dir": "Open Short",
+          "closedPnl": "0.0",
+          "hash": "0x784092f4e01e9fbd79ba044be77f2801b900aada7b11be8f1c093e479f1279a8",
+          "oid": 643919490742,
+          "crossed": false,
+          "fee": "-0.010161",
+          "tid": 47512571976870,
+          "cloid": "0x30875669831562496ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "BTC",
+          "px": "50228.0",
+          "sz": "0.08144",
+          "side": "B",
+          "time": 1798399878334,
+          "startPosition": "-642.04982",
+          "dir": "Close Short",
+          "closedPnl": "-35.011056",
+          "hash": "0xaf4c5d4a2fd502dbb0c6044be77efc01f100752fcad821ad5315089ceed8dcc6",
+          "oid": 643919513081,
+          "crossed": false,
+          "fee": "-0.122717",
+          "tid": 1027840336286011,
+          "cloid": "0x30875669832010752ff10fffffffffff",
+          "feeToken": "USDC",
+          "twapId": null
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "address": "0xb83de012dba672c76a7dbbbf3e459cb59d7d6e36",
+      "displayName": null,
+      "accountValue": "3978.697421",
+      "pnl": {
+        "day": {
+          "pnl": "-8.107887",
+          "roi": "-0.0019852043",
+          "vlm": "0.0"
+        },
+        "week": {
+          "pnl": "105.15212",
+          "roi": "0.0264806939",
+          "vlm": "0.0"
+        },
+        "month": {
+          "pnl": "460.808901",
+          "roi": "0.1274848408",
+          "vlm": "0.0"
+        },
+        "allTime": {
+          "pnl": "241242253.0720410049",
+          "roi": "1.7004146035",
+          "vlm": "6744655046.9899997711"
+        }
+      },
+      "openPositions": [],
+      "recentFills": [
+        {
+          "coin": "@162",
+          "px": "0.092202",
+          "sz": "0.086663",
+          "side": "A",
+          "time": 1794960000028,
+          "startPosition": "0.086663",
+          "dir": "Spot Dust Conversion",
+          "closedPnl": "0.0",
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "oid": 608673194632,
+          "crossed": true,
+          "fee": "0.0",
+          "tid": 0,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26277",
+          "sz": "64220.2",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-64220.2",
+          "dir": "Close Short",
+          "closedPnl": "17084.499806",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "4.725039",
+          "tid": 1000443502055208,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26277",
+          "sz": "2223.6",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-66443.8",
+          "dir": "Close Short",
+          "closedPnl": "591.544308",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.163602",
+          "tid": 711780145846322,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26276",
+          "sz": "22229.0",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-88672.8",
+          "dir": "Close Short",
+          "closedPnl": "5913.80316",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "1.635449",
+          "tid": 896507936431083,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26267",
+          "sz": "384.0",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-89056.8",
+          "dir": "Close Short",
+          "closedPnl": "102.19392",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.028242",
+          "tid": 1681630402872,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26267",
+          "sz": "411.4",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-89468.2",
+          "dir": "Close Short",
+          "closedPnl": "109.485882",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.030257",
+          "tid": 932675668945403,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26267",
+          "sz": "48.0",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-89516.2",
+          "dir": "Close Short",
+          "closedPnl": "12.77424",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.00353",
+          "tid": 924894039325454,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26266",
+          "sz": "376.4",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-89892.6",
+          "dir": "Close Short",
+          "closedPnl": "100.175096",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.027682",
+          "tid": 849513840983517,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26265",
+          "sz": "9532.0",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-99424.6",
+          "dir": "Close Short",
+          "closedPnl": "2536.9418",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.701002",
+          "tid": 181201759335510,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26264",
+          "sz": "553.8",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-99978.4",
+          "dir": "Close Short",
+          "closedPnl": "147.399408",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.040726",
+          "tid": 999046919334007,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26261",
+          "sz": "24272.6",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-124251.0",
+          "dir": "Close Short",
+          "closedPnl": "6461.123394",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "1.784783",
+          "tid": 1069383536155203,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.2626",
+          "sz": "11437.9",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-135688.9",
+          "dir": "Close Short",
+          "closedPnl": "3044.76898",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.841005",
+          "tid": 688184961822275,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26259",
+          "sz": "1523.3",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-137212.2",
+          "dir": "Close Short",
+          "closedPnl": "405.517693",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.112",
+          "tid": 833673213526162,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26255",
+          "sz": "3945.9",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-141158.1",
+          "dir": "Close Short",
+          "closedPnl": "1050.595875",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.290078",
+          "tid": 1064434956806202,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26254",
+          "sz": "1523.6",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-142681.7",
+          "dir": "Close Short",
+          "closedPnl": "405.673736",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.112001",
+          "tid": 337907102999775,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26251",
+          "sz": "3813.9",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-146495.6",
+          "dir": "Close Short",
+          "closedPnl": "1015.603431",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.280332",
+          "tid": 479405743170053,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26251",
+          "sz": "381.0",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-146876.6",
+          "dir": "Close Short",
+          "closedPnl": "101.45649",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.028004",
+          "tid": 962567290219419,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.2625",
+          "sz": "3946.6",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-150823.2",
+          "dir": "Close Short",
+          "closedPnl": "1050.97958",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.290075",
+          "tid": 1084662271642811,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26246",
+          "sz": "2588.5",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-153411.7",
+          "dir": "Close Short",
+          "closedPnl": "689.42109",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.190225",
+          "tid": 629599204823793,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "WLD",
+          "px": "0.26245",
+          "sz": "3947.4",
+          "side": "B",
+          "time": 1794944485673,
+          "startPosition": "-157359.1",
+          "dir": "Close Short",
+          "closedPnl": "1051.38999",
+          "hash": "0xb86f0f04182b910eb9e80449036c6b02035300e9b32eafe05c37ba56d72f6af9",
+          "oid": 608481829777,
+          "crossed": true,
+          "fee": "0.290078",
+          "tid": 859732693863607,
+          "feeToken": "USDC",
+          "twapId": null
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "address": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+      "displayName": "BobbyBigSize",
+      "accountValue": "43013655.6339739934",
+      "pnl": {
+        "day": {
+          "pnl": "-817717.9059819999",
+          "roi": "-0.0186558252",
+          "vlm": "19305694.8000000007"
+        },
+        "week": {
+          "pnl": "-4923206.2645219993",
+          "roi": "-0.0976484784",
+          "vlm": "308017219.1200000048"
+        },
+        "month": {
+          "pnl": "18831575.4281140007",
+          "roi": "0.4841223428",
+          "vlm": "1740258753.0199999809"
+        },
+        "allTime": {
+          "pnl": "201702472.1739740074",
+          "roi": "3.0094369647",
+          "vlm": "25020166005.719997406"
+        }
+      },
+      "openPositions": [
+        {
+          "coin": "BTC",
+          "szi": "-1635.02363",
+          "entryPx": "46589.5",
+          "positionValue": "82113993.2434969991",
+          "unrealizedPnl": "-5938920.5998299997",
+          "returnOnEquity": "-2.3389228498",
+          "leverage": {
+            "type": "cross",
+            "value": 30
+          },
+          "liquidationPx": "60131.9698884874"
+        },
+        {
+          "coin": "ETH",
+          "szi": "2373.9827",
+          "entryPx": "1574.8",
+          "positionValue": "3822112.1469999999",
+          "unrealizedPnl": "83558.61349",
+          "returnOnEquity": "0.5587629864",
+          "leverage": {
+            "type": "cross",
+            "value": 25
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "SOL",
+          "szi": "-213104.86",
+          "entryPx": "60.3101",
+          "positionValue": "13056188.9051900003",
+          "unrealizedPnl": "-203797.870312",
+          "returnOnEquity": "-0.3171361185",
+          "leverage": {
+            "type": "cross",
+            "value": 20
+          },
+          "liquidationPx": "136.3731796957"
+        },
+        {
+          "coin": "AVAX",
+          "szi": "26309.1",
+          "entryPx": "8.3205",
+          "positionValue": "153211.04385",
+          "unrealizedPnl": "-65695.880856",
+          "returnOnEquity": "-3.0010873774",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "BNB",
+          "szi": "-469.711",
+          "entryPx": "758.429",
+          "positionValue": "221830.883681",
+          "unrealizedPnl": "134411.853589",
+          "returnOnEquity": "3.7730412308",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "32493.2116886321"
+        },
+        {
+          "coin": "LTC",
+          "szi": "-103.62",
+          "entryPx": "56.9012",
+          "positionValue": "4420.84368",
+          "unrealizedPnl": "1475.268454",
+          "returnOnEquity": "2.5021037939",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "150829.3150708725"
+        },
+        {
+          "coin": "DOGE",
+          "szi": "-11049677.0",
+          "entryPx": "0.04888",
+          "positionValue": "542726.9852089999",
+          "unrealizedPnl": "-2618.507009",
+          "returnOnEquity": "-0.0484811314",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "1.4631413904"
+        },
+        {
+          "coin": "INJ",
+          "szi": "-14229.5",
+          "entryPx": "6.18932",
+          "positionValue": "73560.8232",
+          "unrealizedPnl": "14510.184934",
+          "returnOnEquity": "0.8237776109",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "1053.2955114811"
+        },
+        {
+          "coin": "kPEPE",
+          "szi": "-36262913.0",
+          "entryPx": "0.004382",
+          "positionValue": "139358.374659",
+          "unrealizedPnl": "19547.324033",
+          "returnOnEquity": "1.2301210211",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "0.4347105584"
+        },
+        {
+          "coin": "XRP",
+          "szi": "5704692.0",
+          "entryPx": "0.771731",
+          "positionValue": "4606595.8369199997",
+          "unrealizedPnl": "204107.927471",
+          "returnOnEquity": "0.9272390143",
+          "leverage": {
+            "type": "cross",
+            "value": 20
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "WLD",
+          "szi": "-5951038.4000000004",
+          "entryPx": "0.29266",
+          "positionValue": "1520906.8838879999",
+          "unrealizedPnl": "220738.710901",
+          "returnOnEquity": "1.2674146311",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "2.8810803284"
+        },
+        {
+          "coin": "UNI",
+          "szi": "-10440.0",
+          "entryPx": "4.63034",
+          "positionValue": "48560.616",
+          "unrealizedPnl": "-219.84043",
+          "returnOnEquity": "-0.0454772244",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "1501.2522413758"
+        },
+        {
+          "coin": "ZRO",
+          "szi": "-89716.2",
+          "entryPx": "1.1688",
+          "positionValue": "56034.944196",
+          "unrealizedPnl": "48825.408354",
+          "returnOnEquity": "2.3281157829",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "166.8633156734"
+        },
+        {
+          "coin": "ADA",
+          "szi": "-26179.0",
+          "entryPx": "0.549523",
+          "positionValue": "3319.75899",
+          "unrealizedPnl": "11066.222474",
+          "returnOnEquity": "7.6923653083",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "596.9606380287"
+        },
+        {
+          "coin": "NEAR",
+          "szi": "-116918.6",
+          "entryPx": "2.19421",
+          "positionValue": "262973.31512",
+          "unrealizedPnl": "-6429.21781",
+          "returnOnEquity": "-0.250608682",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "135.8850182869"
+        },
+        {
+          "coin": "WIF",
+          "szi": "-1226.0",
+          "entryPx": "0.784313",
+          "positionValue": "139.20004",
+          "unrealizedPnl": "822.36868",
+          "returnOnEquity": "4.2761825697",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "12744.4143425806"
+        },
+        {
+          "coin": "ONDO",
+          "szi": "-241204.0",
+          "entryPx": "0.537361",
+          "positionValue": "37632.64808",
+          "unrealizedPnl": "91981.083378",
+          "returnOnEquity": "7.0965539178",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "62.5470281046"
+        },
+        {
+          "coin": "TAO",
+          "szi": "2.19",
+          "entryPx": "310.142",
+          "positionValue": "412.596",
+          "unrealizedPnl": "-266.61552",
+          "returnOnEquity": "-1.9626840251",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "ENA",
+          "szi": "-1810.0",
+          "entryPx": "0.15785",
+          "positionValue": "238.0331",
+          "unrealizedPnl": "47.677143",
+          "returnOnEquity": "1.6687236166",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "8632.4590149524"
+        },
+        {
+          "coin": "POPCAT",
+          "szi": "-4674.0",
+          "entryPx": "0.215958",
+          "positionValue": "108.01614",
+          "unrealizedPnl": "901.374161",
+          "returnOnEquity": "2.6789661842",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "3342.8799315584"
+        },
+        {
+          "coin": "GOAT",
+          "szi": "-327719.0",
+          "entryPx": "0.478596",
+          "positionValue": "3328.641883",
+          "unrealizedPnl": "153516.480785",
+          "returnOnEquity": "2.9363325714",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "45.519595444"
+        },
+        {
+          "coin": "HYPE",
+          "szi": "143337.6",
+          "entryPx": "68.217",
+          "positionValue": "10106160.8256000001",
+          "unrealizedPnl": "328091.972137",
+          "returnOnEquity": "0.1677693096",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "PENGU",
+          "szi": "129017.0",
+          "entryPx": "0.028211",
+          "positionValue": "423.046743",
+          "unrealizedPnl": "-3216.651844",
+          "returnOnEquity": "-4.4188437134",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "FARTCOIN",
+          "szi": "-64474.4",
+          "entryPx": "0.08923",
+          "positionValue": "4389.417152",
+          "unrealizedPnl": "1363.963564",
+          "returnOnEquity": "1.1853583409",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "242.4047715235"
+        },
+        {
+          "coin": "VVV",
+          "szi": "2.2",
+          "entryPx": "30.831",
+          "positionValue": "72.3338",
+          "unrealizedPnl": "4.5056",
+          "returnOnEquity": "0.1992799455",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "PUMP",
+          "szi": "-88532548.0",
+          "entryPx": "0.004609",
+          "positionValue": "301718.923584",
+          "unrealizedPnl": "106401.590241",
+          "returnOnEquity": "2.6071120328",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "0.1798912611"
+        },
+        {
+          "coin": "XPL",
+          "szi": "-5058790.0",
+          "entryPx": "0.084205",
+          "positionValue": "122144.48455",
+          "unrealizedPnl": "303834.093573",
+          "returnOnEquity": "3.5663071945",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "2.9981999166"
+        },
+        {
+          "coin": "LINEA",
+          "szi": "-126660.0",
+          "entryPx": "0.027679",
+          "positionValue": "213.80208",
+          "unrealizedPnl": "3292.091679",
+          "returnOnEquity": "2.8170491509",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": "111.0238063133"
+        },
+        {
+          "coin": "ASTER",
+          "szi": "-830322.0",
+          "entryPx": "0.77843",
+          "positionValue": "331630.6068",
+          "unrealizedPnl": "314717.120682",
+          "returnOnEquity": "2.4345805462",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "18.3614769502"
+        },
+        {
+          "coin": "ZEC",
+          "szi": "5457.07",
+          "entryPx": "802.2262",
+          "positionValue": "4511141.4862000002",
+          "unrealizedPnl": "133336.790984",
+          "returnOnEquity": "0.1522872767",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "MON",
+          "szi": "-13176347.0",
+          "entryPx": "0.02721",
+          "positionValue": "121538.624728",
+          "unrealizedPnl": "236993.08118",
+          "returnOnEquity": "3.3050505335",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "1.141124037"
+        },
+        {
+          "coin": "LIT",
+          "szi": "535853.0",
+          "entryPx": "2.490742",
+          "positionValue": "1458859.7925",
+          "unrealizedPnl": "124187.903797",
+          "returnOnEquity": "0.4652375795",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "XMR",
+          "szi": "7032.095",
+          "entryPx": "355.037",
+          "positionValue": "2825777.0548",
+          "unrealizedPnl": "329117.671504",
+          "returnOnEquity": "0.6591160847",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "GRAM",
+          "szi": "-36567.0",
+          "entryPx": "1.295044",
+          "positionValue": "26779.84245",
+          "unrealizedPnl": "20576.036922",
+          "returnOnEquity": "2.1724902161",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "408.5948396059"
+        },
+        {
+          "coin": "PONS",
+          "szi": "14517.0",
+          "entryPx": "0.587417",
+          "positionValue": "1822.31901",
+          "unrealizedPnl": "-6705.22416",
+          "returnOnEquity": "-2.3589059685",
+          "leverage": {
+            "type": "cross",
+            "value": 3
+          },
+          "liquidationPx": null
+        }
+      ],
+      "recentFills": [
+        {
+          "coin": "xyz:GOLD",
+          "px": "3657.2",
+          "sz": "0.007",
+          "side": "B",
+          "time": 1798399917526,
+          "startPosition": "-459.7448",
+          "dir": "Close Short",
+          "closedPnl": "-0.10591",
+          "hash": "0x73a2516c4e2a5acc751c044be7810e0201440051e92d799e176afcbf0d2e34b7",
+          "oid": 643919676898,
+          "crossed": false,
+          "fee": "-0.000256",
+          "tid": 691293359516397,
+          "cloid": "0x00000000000000000000006812039005",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "HYPE",
+          "px": "70.481",
+          "sz": "12.97",
+          "side": "B",
+          "time": 1798399901457,
+          "startPosition": "143299.74",
+          "dir": "Open Long",
+          "closedPnl": "0.0",
+          "hash": "0x74420b5275a0131875bb044be7803102018d003810a331ea180ab6a534a3ed03",
+          "oid": 643919616156,
+          "crossed": false,
+          "fee": "-0.009141",
+          "tid": 1058129764571096,
+          "cloid": "0x00000000000000000000001970505510",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "826.42",
+          "sz": "0.02",
+          "side": "A",
+          "time": 1798399891137,
+          "startPosition": "5457.09",
+          "dir": "Close Long",
+          "closedPnl": "0.483876",
+          "hash": "0x33d9adf167f4021d3553044be77faa0201dd00d702f720efd7a2594426f7dc07",
+          "oid": 643919563917,
+          "crossed": false,
+          "fee": "-0.000165",
+          "tid": 577030502668653,
+          "cloid": "0x00000000000000000000001970505162",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "HYPE",
+          "px": "70.52",
+          "sz": "4.73",
+          "side": "B",
+          "time": 1798399875445,
+          "startPosition": "143295.01",
+          "dir": "Open Long",
+          "closedPnl": "0.0",
+          "hash": "0x9bcc590a41674def9d46044be77ed101890070efdc6a6cc13f95045d006b27da",
+          "oid": 643919496782,
+          "crossed": false,
+          "fee": "-0.003335",
+          "tid": 785948019783833,
+          "cloid": "0x00000000000000000000001970504641",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:GOLD",
+          "px": "3657.8",
+          "sz": "0.273",
+          "side": "B",
+          "time": 1798399871032,
+          "startPosition": "-460.0178",
+          "dir": "Close Short",
+          "closedPnl": "-4.29429",
+          "hash": "0x45fd0b065cf465a84776044be77e9001af0022ebf7f7847ae9c5b6591bf83f92",
+          "oid": 643919404038,
+          "crossed": false,
+          "fee": "-0.009985",
+          "tid": 1100526065687498,
+          "cloid": "0x00000000000000000000006812037359",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:GOLD",
+          "px": "3657.8",
+          "sz": "0.2731",
+          "side": "B",
+          "time": 1798399858950,
+          "startPosition": "-460.2909",
+          "dir": "Close Short",
+          "closedPnl": "-4.295863",
+          "hash": "0xe8bed36f7b769beaea38044be77ddc02015b00551679babc8c877ec23a7a75d5",
+          "oid": 643919404038,
+          "crossed": false,
+          "fee": "-0.009989",
+          "tid": 827866728457257,
+          "cloid": "0x00000000000000000000006812037359",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:GOLD",
+          "px": "3657.8",
+          "sz": "0.0799",
+          "side": "B",
+          "time": 1798399857771,
+          "startPosition": "-460.3708",
+          "dir": "Close Short",
+          "closedPnl": "-1.256827",
+          "hash": "0x96c4c1895468ba23983e044be77dca02029c006eef6bd8f53a8d6cdc136c940e",
+          "oid": 643919404038,
+          "crossed": false,
+          "fee": "-0.002922",
+          "tid": 307669353119947,
+          "cloid": "0x00000000000000000000006812037359",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "XRP",
+          "px": "0.80679",
+          "sz": "403.0",
+          "side": "A",
+          "time": 1798399855475,
+          "startPosition": "5705095.0",
+          "dir": "Close Long",
+          "closedPnl": "14.128777",
+          "hash": "0x6c281c45f23e06366da1044be77daa020821002b8d3125080ff0c798b131e021",
+          "oid": 643919357666,
+          "crossed": false,
+          "fee": "-0.003251",
+          "tid": 208393446257109,
+          "cloid": "0x00000000000000000000001970502603",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "825.43",
+          "sz": "0.05",
+          "side": "A",
+          "time": 1798399854465,
+          "startPosition": "5457.14",
+          "dir": "Close Long",
+          "closedPnl": "1.16019",
+          "hash": "0x0da3511e73d8ee6f0f1d044be77d9f01c20069040edc0d41b16bfc7132dcc859",
+          "oid": 643919354808,
+          "crossed": false,
+          "fee": "-0.000412",
+          "tid": 251717822595239,
+          "cloid": "0x00000000000000000000001970502589",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "824.95",
+          "sz": "1.29",
+          "side": "A",
+          "time": 1798399851162,
+          "startPosition": "5458.43",
+          "dir": "Close Long",
+          "closedPnl": "29.313702",
+          "hash": "0xfc0590bba1216b2dfd7f044be77d7202010000a13c248a009fce3c0e60254518",
+          "oid": 643919335889,
+          "crossed": false,
+          "fee": "-0.010641",
+          "tid": 97496635161818,
+          "cloid": "0x00000000000000000000001970502523",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "824.95",
+          "sz": "0.02",
+          "side": "A",
+          "time": 1798399851026,
+          "startPosition": "5458.45",
+          "dir": "Close Long",
+          "closedPnl": "0.454476",
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "oid": 643919335889,
+          "crossed": false,
+          "fee": "-0.000164",
+          "tid": 256771958083295,
+          "cloid": "0x00000000000000000000001970502523",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "824.95",
+          "sz": "6.54",
+          "side": "A",
+          "time": 1798399850287,
+          "startPosition": "5464.99",
+          "dir": "Close Long",
+          "closedPnl": "148.613652",
+          "hash": "0x4755250b4c9dff7548ce044be77d6501d0003cf0e7911e47eb1dd05e0b91d95f",
+          "oid": 643919328952,
+          "crossed": false,
+          "fee": "-0.053951",
+          "tid": 1109370050533411,
+          "cloid": "0x00000000000000000000001970502456",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "824.83",
+          "sz": "0.38",
+          "side": "A",
+          "time": 1798399842269,
+          "startPosition": "5465.37",
+          "dir": "Close Long",
+          "closedPnl": "8.589444",
+          "hash": "0xbf2d5635846b8e29c0a7044be77cf8020136001b1f6eacfb62f60188436f6814",
+          "oid": 643919295874,
+          "crossed": false,
+          "fee": "-0.003134",
+          "tid": 256012222331354,
+          "cloid": "0x00000000000000000000001970502070",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:GOLD",
+          "px": "3658.0",
+          "sz": "0.0316",
+          "side": "A",
+          "time": 1798399838025,
+          "startPosition": "-460.3392",
+          "dir": "Open Short",
+          "closedPnl": "0.0",
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "oid": 643919017262,
+          "crossed": false,
+          "fee": "-0.001155",
+          "tid": 875976168657746,
+          "cloid": "0x00000000000000000000006812034910",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "HYPE",
+          "px": "70.482",
+          "sz": "64.42",
+          "side": "B",
+          "time": 1798399835480,
+          "startPosition": "143230.59",
+          "dir": "Open Long",
+          "closedPnl": "0.0",
+          "hash": "0x874c6b802d52f3eb88c6044be77c9d01a4008365c85612bd2b1516d2ec56cdd6",
+          "oid": 643919243380,
+          "crossed": false,
+          "fee": "-0.045404",
+          "tid": 420540313441270,
+          "cloid": "0x00000000000000000000001970501552",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "HYPE",
+          "px": "70.482",
+          "sz": "6.11",
+          "side": "B",
+          "time": 1798399835480,
+          "startPosition": "143224.48",
+          "dir": "Open Long",
+          "closedPnl": "0.0",
+          "hash": "0x874c6b802d52f3eb88c6044be77c9d01a4008365c85612bd2b1516d2ec56cdd6",
+          "oid": 643919243379,
+          "crossed": false,
+          "fee": "-0.004306",
+          "tid": 342098122884229,
+          "cloid": "0x00000000000000000000001970501551",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "825.0",
+          "sz": "0.14",
+          "side": "A",
+          "time": 1798399835250,
+          "startPosition": "5465.51",
+          "dir": "Close Long",
+          "closedPnl": "3.188332",
+          "hash": "0xa7883d3b7b367d31a901044be77c9a018100552116399c034b50e88e3a3a571c",
+          "oid": 643919230719,
+          "crossed": false,
+          "fee": "-0.001155",
+          "tid": 688163927653975,
+          "cloid": "0x00000000000000000000001970501488",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:GOLD",
+          "px": "3658.0",
+          "sz": "0.0079",
+          "side": "A",
+          "time": 1798399834045,
+          "startPosition": "-460.3313",
+          "dir": "Open Short",
+          "closedPnl": "0.0",
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "oid": 643919017262,
+          "crossed": false,
+          "fee": "-0.000288",
+          "tid": 958933071251840,
+          "cloid": "0x00000000000000000000006812034910",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ZEC",
+          "px": "825.0",
+          "sz": "0.02",
+          "side": "A",
+          "time": 1798399833977,
+          "startPosition": "5465.53",
+          "dir": "Close Long",
+          "closedPnl": "0.455476",
+          "hash": "0x1d3643c154a10aba1eb0044be77c8701cf005ba6efa4298cc0feef1413a4e4a4",
+          "oid": 643919230719,
+          "crossed": false,
+          "fee": "-0.000165",
+          "tid": 1112134722783275,
+          "cloid": "0x00000000000000000000001970501488",
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "HYPE",
+          "px": "70.489",
+          "sz": "48.89",
+          "side": "B",
+          "time": 1798399831006,
+          "startPosition": "143175.59",
+          "dir": "Open Long",
+          "closedPnl": "0.0",
+          "hash": "0x5c6acec3ce24df9c5de4044be77c5b02020300a96927fe6e00337a168d28b987",
+          "oid": 643919225495,
+          "crossed": false,
+          "fee": "-0.034462",
+          "tid": 684147761305313,
+          "cloid": "0x00000000000000000000001970501463",
+          "feeToken": "USDC",
+          "twapId": null
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "address": "0x9794bbbc222b6b93c1417d01aa1ff06d42e5333b",
+      "displayName": "SMARTEST",
+      "accountValue": "54.775537",
+      "pnl": {
+        "day": {
+          "pnl": "0.207071",
+          "roi": "0.00207071",
+          "vlm": "0.0"
+        },
+        "week": {
+          "pnl": "2.594354",
+          "roi": "0.02594354",
+          "vlm": "0.0"
+        },
+        "month": {
+          "pnl": "5.428186",
+          "roi": "0.05428186",
+          "vlm": "0.0"
+        },
+        "allTime": {
+          "pnl": "144136377.0555369854",
+          "roi": "7.5867175545",
+          "vlm": "26418469.1600000001"
+        }
+      },
+      "openPositions": [],
+      "recentFills": [
+        {
+          "coin": "@107",
+          "px": "68.08",
+          "sz": "0.15",
+          "side": "B",
+          "time": 1794661744063,
+          "startPosition": "0.60030587",
+          "dir": "Buy",
+          "closedPnl": "0.0",
+          "hash": "0xf29b589ca889b4fdf4150448c6e0d702012d0082438cd3d0966403ef678d8ee8",
+          "oid": 604932248667,
+          "crossed": false,
+          "fee": "0.00006",
+          "tid": 540981081356978,
+          "feeToken": "HYPE",
+          "twapId": null
+        },
+        {
+          "coin": "@125",
+          "px": "0.004148",
+          "sz": "2502.63",
+          "side": "A",
+          "time": 1793538708847,
+          "startPosition": "2871.65243059",
+          "dir": "Sell",
+          "closedPnl": "7.87827925",
+          "hash": "0xefb0264546970172f1290447d61b5901ac003e2ae19a20449378d198059adb5d",
+          "oid": 591927123242,
+          "crossed": true,
+          "fee": "0.0069033",
+          "tid": 947669956704066,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@107",
+          "px": "88.608",
+          "sz": "0.15",
+          "side": "B",
+          "time": 1790867854906,
+          "startPosition": "0.00000004",
+          "dir": "Buy",
+          "closedPnl": "0.0",
+          "hash": "0xb2f817eaf9bcf38db47104459d612702032800d094b0125f56c0c33db8b0cd78",
+          "oid": 562505263822,
+          "crossed": true,
+          "fee": "0.00009974",
+          "tid": 590345601487988,
+          "feeToken": "HYPE",
+          "twapId": null
+        },
+        {
+          "coin": "@176",
+          "px": "0.00004",
+          "sz": "343738.36",
+          "side": "A",
+          "time": 1790867767433,
+          "startPosition": "343738.3639",
+          "dir": "Sell",
+          "closedPnl": "-78.37234607",
+          "hash": "0x14ad0b059050f094162604459d5c5f02040a00eb2b540f66b875b6584f54ca7e",
+          "oid": 562503557158,
+          "crossed": true,
+          "fee": "0.00914344",
+          "tid": 942752499399770,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@176",
+          "px": "0.000088",
+          "sz": "45000.0",
+          "side": "A",
+          "time": 1790867767433,
+          "startPosition": "388738.3639",
+          "dir": "Sell",
+          "closedPnl": "-8.09999999",
+          "hash": "0x14ad0b059050f094162604459d5c5f02040a00eb2b540f66b875b6584f54ca7e",
+          "oid": 562503557158,
+          "crossed": true,
+          "fee": "0.0026334",
+          "tid": 606386406488338,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@176",
+          "px": "0.00009",
+          "sz": "112478.35",
+          "side": "A",
+          "time": 1790867767433,
+          "startPosition": "501216.7139",
+          "dir": "Sell",
+          "closedPnl": "-20.02114629",
+          "hash": "0x14ad0b059050f094162604459d5c5f02040a00eb2b540f66b875b6584f54ca7e",
+          "oid": 562503557158,
+          "crossed": true,
+          "fee": "0.00673182",
+          "tid": 140443583844160,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@4",
+          "px": "0.98662784",
+          "sz": "0.95108",
+          "side": "A",
+          "time": 1767916800020,
+          "startPosition": "0.95108",
+          "dir": "Spot Dust Conversion",
+          "closedPnl": "0.0",
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "oid": 290116911487,
+          "crossed": true,
+          "fee": "0.0",
+          "tid": 0,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@195",
+          "px": "0.000246",
+          "sz": "0.0037",
+          "side": "A",
+          "time": 1764806400032,
+          "startPosition": "0.0037",
+          "dir": "Spot Dust Conversion",
+          "closedPnl": "0.0",
+          "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "oid": 257319235290,
+          "crossed": true,
+          "fee": "0.0",
+          "tid": 0,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@107",
+          "px": "34.201",
+          "sz": "1.85",
+          "side": "B",
+          "time": 1764749775711,
+          "startPosition": "0.00000298",
+          "dir": "Buy",
+          "closedPnl": "0.0",
+          "hash": "0x1eb3fde4b6c8dae4202d0430a8f82002038400ca51cbf9b6c27ca93775ccb4ce",
+          "oid": 256553038087,
+          "crossed": true,
+          "fee": "0.00110074",
+          "tid": 1034395683764466,
+          "feeToken": "HYPE",
+          "twapId": null
+        },
+        {
+          "coin": "@195",
+          "px": "0.000456",
+          "sz": "11460.81",
+          "side": "A",
+          "time": 1764749737382,
+          "startPosition": "11460.8137",
+          "dir": "Sell",
+          "closedPnl": "-0.1260689",
+          "hash": "0x261cc18c7605e3d227960430a8f6480202d00072110902a4c9e56cdf3509bdbc",
+          "oid": 256552634711,
+          "crossed": true,
+          "fee": "0.00310954",
+          "tid": 1082001649259173,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@195",
+          "px": "0.000457",
+          "sz": "12500.0",
+          "side": "A",
+          "time": 1764749737382,
+          "startPosition": "23960.8137",
+          "dir": "Sell",
+          "closedPnl": "-0.12499999",
+          "hash": "0x261cc18c7605e3d227960430a8f6480202d00072110902a4c9e56cdf3509bdbc",
+          "oid": 256552634711,
+          "crossed": true,
+          "fee": "0.00339893",
+          "tid": 522993625606192,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@195",
+          "px": "0.000458",
+          "sz": "12500.0",
+          "side": "A",
+          "time": 1764749737382,
+          "startPosition": "36460.8137",
+          "dir": "Sell",
+          "closedPnl": "-0.11249999",
+          "hash": "0x261cc18c7605e3d227960430a8f6480202d00072110902a4c9e56cdf3509bdbc",
+          "oid": 256552634711,
+          "crossed": true,
+          "fee": "0.00340637",
+          "tid": 58975231137433,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@195",
+          "px": "0.000459",
+          "sz": "12500.0",
+          "side": "A",
+          "time": 1764749737382,
+          "startPosition": "48960.8137",
+          "dir": "Sell",
+          "closedPnl": "-0.09999999",
+          "hash": "0x261cc18c7605e3d227960430a8f6480202d00072110902a4c9e56cdf3509bdbc",
+          "oid": 256552634711,
+          "crossed": true,
+          "fee": "0.00341381",
+          "tid": 126688422151504,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@195",
+          "px": "0.00046",
+          "sz": "12500.0",
+          "side": "A",
+          "time": 1764749737382,
+          "startPosition": "61460.8137",
+          "dir": "Sell",
+          "closedPnl": "-0.08749999",
+          "hash": "0x261cc18c7605e3d227960430a8f6480202d00072110902a4c9e56cdf3509bdbc",
+          "oid": 256552634711,
+          "crossed": true,
+          "fee": "0.00342124",
+          "tid": 364035153254041,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@195",
+          "px": "0.000461",
+          "sz": "12500.0",
+          "side": "A",
+          "time": 1764749737382,
+          "startPosition": "73960.8137",
+          "dir": "Sell",
+          "closedPnl": "-0.07499999",
+          "hash": "0x261cc18c7605e3d227960430a8f6480202d00072110902a4c9e56cdf3509bdbc",
+          "oid": 256552634711,
+          "crossed": true,
+          "fee": "0.00342868",
+          "tid": 62698993295415,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@195",
+          "px": "0.000462",
+          "sz": "12500.0",
+          "side": "A",
+          "time": 1764749737382,
+          "startPosition": "86460.8137",
+          "dir": "Sell",
+          "closedPnl": "-0.06249999",
+          "hash": "0x261cc18c7605e3d227960430a8f6480202d00072110902a4c9e56cdf3509bdbc",
+          "oid": 256552634711,
+          "crossed": true,
+          "fee": "0.00343612",
+          "tid": 910290938989379,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@195",
+          "px": "0.000463",
+          "sz": "12500.0",
+          "side": "A",
+          "time": 1764749737382,
+          "startPosition": "98960.8137",
+          "dir": "Sell",
+          "closedPnl": "-0.04999999",
+          "hash": "0x261cc18c7605e3d227960430a8f6480202d00072110902a4c9e56cdf3509bdbc",
+          "oid": 256552634711,
+          "crossed": true,
+          "fee": "0.00344356",
+          "tid": 734909961950183,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@195",
+          "px": "0.000464",
+          "sz": "12500.0",
+          "side": "A",
+          "time": 1764749737382,
+          "startPosition": "111460.8137",
+          "dir": "Sell",
+          "closedPnl": "-0.03749999",
+          "hash": "0x261cc18c7605e3d227960430a8f6480202d00072110902a4c9e56cdf3509bdbc",
+          "oid": 256552634711,
+          "crossed": true,
+          "fee": "0.00345099",
+          "tid": 135291133291117,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@195",
+          "px": "0.000465",
+          "sz": "12500.0",
+          "side": "A",
+          "time": 1764749737382,
+          "startPosition": "123960.8137",
+          "dir": "Sell",
+          "closedPnl": "-0.02499999",
+          "hash": "0x261cc18c7605e3d227960430a8f6480202d00072110902a4c9e56cdf3509bdbc",
+          "oid": 256552634711,
+          "crossed": true,
+          "fee": "0.00345843",
+          "tid": 1035870847064427,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "@195",
+          "px": "0.000466",
+          "sz": "12500.0",
+          "side": "A",
+          "time": 1764749737382,
+          "startPosition": "136460.8137",
+          "dir": "Sell",
+          "closedPnl": "-0.01249999",
+          "hash": "0x261cc18c7605e3d227960430a8f6480202d00072110902a4c9e56cdf3509bdbc",
+          "oid": 256552634711,
+          "crossed": true,
+          "fee": "0.00346587",
+          "tid": 432292745560571,
+          "feeToken": "USDC",
+          "twapId": null
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "address": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+      "displayName": null,
+      "accountValue": "140195205.8210969865",
+      "pnl": {
+        "day": {
+          "pnl": "16430.415988",
+          "roi": "0.0001171255",
+          "vlm": "0.0"
+        },
+        "week": {
+          "pnl": "144519.294471",
+          "roi": "0.0010312962",
+          "vlm": "0.0"
+        },
+        "month": {
+          "pnl": "819629.491258",
+          "roi": "0.0051272435",
+          "vlm": "0.0"
+        },
+        "allTime": {
+          "pnl": "141994816.3410969973",
+          "roi": "0.2690985066",
+          "vlm": "0.0"
+        }
+      },
+      "openPositions": [],
+      "recentFills": []
+    },
+    {
+      "rank": 9,
+      "address": "0x880ac484a1743862989a441d6d867238c7aa311c",
+      "displayName": "x.com/SilkBtc",
+      "accountValue": "298856.82218",
+      "pnl": {
+        "day": {
+          "pnl": "-146.215031",
+          "roi": "-0.0067347328",
+          "vlm": "60959.49"
+        },
+        "week": {
+          "pnl": "147459.136348",
+          "roi": "0.0563348209",
+          "vlm": "923364.0600000001"
+        },
+        "month": {
+          "pnl": "160049.811524",
+          "roi": "0.0614404573",
+          "vlm": "11825188.1799999997"
+        },
+        "allTime": {
+          "pnl": "123537184.5021799952",
+          "roi": "1.7884947249",
+          "vlm": "6888650476.3800001144"
+        }
+      },
+      "openPositions": [
+        {
+          "coin": "BTC",
+          "szi": "-0.17735",
+          "entryPx": "46502.0",
+          "positionValue": "8906.69435",
+          "unrealizedPnl": "-659.56465",
+          "returnOnEquity": "-0.8797256032",
+          "leverage": {
+            "type": "cross",
+            "value": 11
+          },
+          "liquidationPx": "1317344.4124535776"
+        },
+        {
+          "coin": "SOL",
+          "szi": "-6.3",
+          "entryPx": "59.057",
+          "positionValue": "385.97832",
+          "unrealizedPnl": "-13.91922",
+          "returnOnEquity": "-0.4115244594",
+          "leverage": {
+            "type": "cross",
+            "value": 11
+          },
+          "liquidationPx": "35296.7896542005"
+        },
+        {
+          "coin": "kPEPE",
+          "szi": "-56299.0",
+          "entryPx": "0.004984",
+          "positionValue": "216.357057",
+          "unrealizedPnl": "64.237159",
+          "returnOnEquity": "2.2893258427",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "3.8529072465"
+        },
+        {
+          "coin": "ZRO",
+          "szi": "-158.2",
+          "entryPx": "1.6004",
+          "positionValue": "98.81172",
+          "unrealizedPnl": "154.37156",
+          "returnOnEquity": "3.0486128468",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "1308.1374802092"
+        },
+        {
+          "coin": "HYPE",
+          "szi": "0.22",
+          "entryPx": "64.432",
+          "positionValue": "15.5111",
+          "unrealizedPnl": "1.33606",
+          "returnOnEquity": "0.754035262",
+          "leverage": {
+            "type": "cross",
+            "value": 8
+          },
+          "liquidationPx": null
+        },
+        {
+          "coin": "PUMP",
+          "szi": "-741.0",
+          "entryPx": "0.005818",
+          "positionValue": "2.525328",
+          "unrealizedPnl": "1.786012",
+          "returnOnEquity": "2.0712956992",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": "292.4439856153"
+        },
+        {
+          "coin": "ZEC",
+          "szi": "-0.45",
+          "entryPx": "944.136",
+          "positionValue": "372.0195",
+          "unrealizedPnl": "52.841724",
+          "returnOnEquity": "1.2437408032",
+          "leverage": {
+            "type": "cross",
+            "value": 10
+          },
+          "liquidationPx": "482378.8611407407"
+        },
+        {
+          "coin": "XMR",
+          "szi": "2.61",
+          "entryPx": "311.964",
+          "positionValue": "1048.7502",
+          "unrealizedPnl": "234.52396",
+          "returnOnEquity": "1.4401645911",
+          "leverage": {
+            "type": "cross",
+            "value": 5
+          },
+          "liquidationPx": null
+        }
+      ],
+      "recentFills": [
+        {
+          "coin": "xyz:INTC",
+          "px": "56.595",
+          "sz": "5.98",
+          "side": "A",
+          "time": 1798394339771,
+          "startPosition": "-26.36",
+          "dir": "Open Short",
+          "closedPnl": "0.0",
+          "hash": "0x3c80246e069762ea3df9044be64fab0207920053a19a81bce048cfc0c59b3cd4",
+          "oid": 643888537303,
+          "crossed": false,
+          "fee": "0.008122",
+          "tid": 1047165493956184,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.595",
+          "sz": "4.31",
+          "side": "A",
+          "time": 1798394339771,
+          "startPosition": "-22.05",
+          "dir": "Open Short",
+          "closedPnl": "0.0",
+          "hash": "0x912769b4edcceec492a1044be64fab02077d009a88c00d9634f01507acc0c8af",
+          "oid": 643888537303,
+          "crossed": false,
+          "fee": "0.005854",
+          "tid": 509704076307893,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.595",
+          "sz": "0.63",
+          "side": "A",
+          "time": 1798394339716,
+          "startPosition": "-21.42",
+          "dir": "Open Short",
+          "closedPnl": "0.0",
+          "hash": "0x3a364a3a236c9d003bb0044be64faa020bac001fbe6fbbd2ddfef58ce26076ea",
+          "oid": 643888537303,
+          "crossed": false,
+          "fee": "0.000855",
+          "tid": 247596563254619,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.595",
+          "sz": "19.49",
+          "side": "A",
+          "time": 1798394338777,
+          "startPosition": "-1.93",
+          "dir": "Open Short",
+          "closedPnl": "0.0",
+          "hash": "0x5c236eb9d0df3d435d9d044be64f9c020a61009f6bd25c15ffec1a0c8fd3172d",
+          "oid": 643888537303,
+          "crossed": false,
+          "fee": "0.026472",
+          "tid": 99207755859720,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.595",
+          "sz": "4.59",
+          "side": "A",
+          "time": 1798394338649,
+          "startPosition": "2.66",
+          "dir": "Long > Short",
+          "closedPnl": "-0.0133",
+          "hash": "0x23e3014c9c8306f8255c044be64f9a020b5e0032378625cac7abac9f5b86e0e2",
+          "oid": 643888537303,
+          "crossed": false,
+          "fee": "0.006234",
+          "tid": 1094726678331510,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.6",
+          "sz": "2.28",
+          "side": "B",
+          "time": 1798391522910,
+          "startPosition": "0.38",
+          "dir": "Open Long",
+          "closedPnl": "0.0",
+          "hash": "0x072eb0ec9a54bf7e08a8044be5b77802026d00d23557de50aaf75c3f59589968",
+          "oid": 643875197574,
+          "crossed": false,
+          "fee": "0.003097",
+          "tid": 222438216821020,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.6",
+          "sz": "2.28",
+          "side": "B",
+          "time": 1798391522230,
+          "startPosition": "-1.9",
+          "dir": "Short > Long",
+          "closedPnl": "0.09842",
+          "hash": "0xcfaadf709c280944d124044be5b76e0201440056372b281673738ac35b2be32f",
+          "oid": 643875197574,
+          "crossed": false,
+          "fee": "0.003097",
+          "tid": 1125025640248972,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.6",
+          "sz": "1.77",
+          "side": "B",
+          "time": 1798391520087,
+          "startPosition": "-3.67",
+          "dir": "Close Short",
+          "closedPnl": "0.091686",
+          "hash": "0xd2854de76bbce68bd3ff044be5b74f02028000cd06b0055d764df93a2ab0c076",
+          "oid": 643875197574,
+          "crossed": false,
+          "fee": "0.002404",
+          "tid": 19935289852369,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.6",
+          "sz": "3.5",
+          "side": "B",
+          "time": 1798391519748,
+          "startPosition": "-7.17",
+          "dir": "Close Short",
+          "closedPnl": "0.1813",
+          "hash": "0x627311633236983863ec044be5b74a0204010048cd39b70a063bbcb5f13a7223",
+          "oid": 643875197574,
+          "crossed": false,
+          "fee": "0.004754",
+          "tid": 714119693212574,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.6",
+          "sz": "19.48",
+          "side": "B",
+          "time": 1798391519548,
+          "startPosition": "-26.65",
+          "dir": "Close Short",
+          "closedPnl": "1.009064",
+          "hash": "0xc13cf724f986940dc2b6044be5b74702048d000a9489b2df6505a277b88a6df8",
+          "oid": 643875197574,
+          "crossed": false,
+          "fee": "0.026461",
+          "tid": 223194943406193,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.6",
+          "sz": "4.6",
+          "side": "B",
+          "time": 1798391519548,
+          "startPosition": "-31.25",
+          "dir": "Close Short",
+          "closedPnl": "0.23828",
+          "hash": "0x0e698089dff551920fe3044be5b74702048c006f7af87064b2322bdc9ef92b7c",
+          "oid": 643875197574,
+          "crossed": false,
+          "fee": "0.006248",
+          "tid": 1017869548823705,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.6",
+          "sz": "0.42",
+          "side": "B",
+          "time": 1798391518061,
+          "startPosition": "-31.67",
+          "dir": "Close Short",
+          "closedPnl": "0.021756",
+          "hash": "0xd9f32d3262c06b58db6c044be5b73202016a0017fdc38a2a7dbbd88521c44543",
+          "oid": 643875197574,
+          "crossed": false,
+          "fee": "0.00057",
+          "tid": 609665850357192,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.6",
+          "sz": "0.67",
+          "side": "B",
+          "time": 1798391517659,
+          "startPosition": "-32.34",
+          "dir": "Close Short",
+          "closedPnl": "0.034706",
+          "hash": "0x58f8e4af77f3f0745a72044be5b72c0201d3009512f70f46fcc1900236f7ca5e",
+          "oid": 643875197574,
+          "crossed": false,
+          "fee": "0.00091",
+          "tid": 872248360163754,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.62",
+          "sz": "5.77",
+          "side": "B",
+          "time": 1798391341824,
+          "startPosition": "-38.11",
+          "dir": "Close Short",
+          "closedPnl": "0.183486",
+          "hash": "0x07137632691bdfc1088d044be5ade102026c0018041efe93aadc2185281fb9ab",
+          "oid": 643874241350,
+          "crossed": false,
+          "fee": "0.00784",
+          "tid": 472622344953332,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.62",
+          "sz": "7.38",
+          "side": "B",
+          "time": 1798391341824,
+          "startPosition": "-45.49",
+          "dir": "Close Short",
+          "closedPnl": "0.234684",
+          "hash": "0xa16c88fc35f95ac9a2e6044be5ade102026a00e1d0fc799b4535344ef4fd34b4",
+          "oid": 643874241350,
+          "crossed": false,
+          "fee": "0.010028",
+          "tid": 484090409025533,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.62",
+          "sz": "4.74",
+          "side": "B",
+          "time": 1798391341824,
+          "startPosition": "-50.23",
+          "dir": "Close Short",
+          "closedPnl": "0.150732",
+          "hash": "0xd61eae8fcfb450dad798044be5ade102026600756ab76fac79e759e28eb82ac5",
+          "oid": 643874241350,
+          "crossed": false,
+          "fee": "0.006441",
+          "tid": 572511488421596,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.62",
+          "sz": "17.11",
+          "side": "B",
+          "time": 1798391265176,
+          "startPosition": "-67.34",
+          "dir": "Close Short",
+          "closedPnl": "0.544098",
+          "hash": "0xa6981f7d4f52407aa811044be5a9fb016e003762ea555f4c4a60cad00e561a65",
+          "oid": 643874241350,
+          "crossed": false,
+          "fee": "0.02325",
+          "tid": 443236279779092,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.583",
+          "sz": "1.16",
+          "side": "B",
+          "time": 1798390857232,
+          "startPosition": "-68.5",
+          "dir": "Close Short",
+          "closedPnl": "0.079808",
+          "hash": "0x679093931308c968690a044be594070202250078ae0be83a0b593ee5d20ca353",
+          "oid": 643871165194,
+          "crossed": false,
+          "fee": "0.001575",
+          "tid": 291501111764204,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.583",
+          "sz": "3.5",
+          "side": "B",
+          "time": 1798390857027,
+          "startPosition": "-72.0",
+          "dir": "Close Short",
+          "closedPnl": "0.2408",
+          "hash": "0x8967f7237c3990dc8ae1044be594050202ba0009173cafae2d30a2763b3d6ac7",
+          "oid": 643871165194,
+          "crossed": false,
+          "fee": "0.004752",
+          "tid": 79015433445003,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "xyz:INTC",
+          "px": "56.583",
+          "sz": "19.64",
+          "side": "B",
+          "time": 1798390857027,
+          "startPosition": "-91.64",
+          "dir": "Close Short",
+          "closedPnl": "1.351232",
+          "hash": "0x3ff8cbaf962e3a834172044be594050202b1009531215955e3c177025522146d",
+          "oid": 643871165194,
+          "crossed": false,
+          "fee": "0.02667",
+          "tid": 595224302995268,
+          "feeToken": "USDC",
+          "twapId": null
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "address": "0x20c2d95a3dfdca9e9ad12794d5fa6fad99da44f5",
+      "displayName": null,
+      "accountValue": "2.445963",
+      "pnl": {
+        "day": {
+          "pnl": "0.054141",
+          "roi": "0.000108282",
+          "vlm": "0.0"
+        },
+        "week": {
+          "pnl": "0.063481",
+          "roi": "0.000126962",
+          "vlm": "0.0"
+        },
+        "month": {
+          "pnl": "0.0",
+          "roi": "0.0",
+          "vlm": "0.0"
+        },
+        "allTime": {
+          "pnl": "122544571.0259630084",
+          "roi": "1.1416696209",
+          "vlm": "1534574048.5699999332"
+        }
+      },
+      "openPositions": [],
+      "recentFills": [
+        {
+          "coin": "ETH",
+          "px": "2137.4",
+          "sz": "14.3656",
+          "side": "B",
+          "time": 1779141572337,
+          "startPosition": "-14.3656",
+          "dir": "Close Short",
+          "closedPnl": "5848.810384",
+          "hash": "0x57fefff8c63adee25978043bb5469901760017de613dfdb4fbc7ab4b853eb8cc",
+          "oid": 432000553560,
+          "crossed": true,
+          "fee": "13.817265",
+          "tid": 207006216122087,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2137.4",
+          "sz": "0.01",
+          "side": "B",
+          "time": 1779141572337,
+          "startPosition": "-14.3756",
+          "dir": "Close Short",
+          "closedPnl": "4.0714",
+          "hash": "0x57fefff8c63adee25978043bb5469901760017de613dfdb4fbc7ab4b853eb8cc",
+          "oid": 432000553560,
+          "crossed": true,
+          "fee": "0.009618",
+          "tid": 661152375295580,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2137.4",
+          "sz": "9.3572",
+          "side": "B",
+          "time": 1779141572337,
+          "startPosition": "-23.7328",
+          "dir": "Close Short",
+          "closedPnl": "3809.690408",
+          "hash": "0x57fefff8c63adee25978043bb5469901760017de613dfdb4fbc7ab4b853eb8cc",
+          "oid": 432000553560,
+          "crossed": true,
+          "fee": "9.000035",
+          "tid": 998860150374075,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2137.4",
+          "sz": "40.3067",
+          "side": "B",
+          "time": 1779141572337,
+          "startPosition": "-64.0395",
+          "dir": "Close Short",
+          "closedPnl": "16410.469838",
+          "hash": "0x57fefff8c63adee25978043bb5469901760017de613dfdb4fbc7ab4b853eb8cc",
+          "oid": 432000553560,
+          "crossed": true,
+          "fee": "38.768193",
+          "tid": 826405732152914,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2137.4",
+          "sz": "0.9357",
+          "side": "B",
+          "time": 1779141572337,
+          "startPosition": "-64.9752",
+          "dir": "Close Short",
+          "closedPnl": "380.960898",
+          "hash": "0x57fefff8c63adee25978043bb5469901760017de613dfdb4fbc7ab4b853eb8cc",
+          "oid": 432000553560,
+          "crossed": true,
+          "fee": "0.899984",
+          "tid": 910463160304394,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2137.4",
+          "sz": "2.0455",
+          "side": "B",
+          "time": 1779141572337,
+          "startPosition": "-67.0207",
+          "dir": "Close Short",
+          "closedPnl": "832.80487",
+          "hash": "0x57fefff8c63adee25978043bb5469901760017de613dfdb4fbc7ab4b853eb8cc",
+          "oid": 432000553560,
+          "crossed": true,
+          "fee": "1.967423",
+          "tid": 387584873036305,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2137.4",
+          "sz": "0.2249",
+          "side": "B",
+          "time": 1779141572337,
+          "startPosition": "-67.2456",
+          "dir": "Close Short",
+          "closedPnl": "91.565786",
+          "hash": "0x57fefff8c63adee25978043bb5469901760017de613dfdb4fbc7ab4b853eb8cc",
+          "oid": 432000553560,
+          "crossed": true,
+          "fee": "0.216315",
+          "tid": 220157805133496,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2138.2",
+          "sz": "2.5074",
+          "side": "B",
+          "time": 1779140521437,
+          "startPosition": "-69.753",
+          "dir": "Close Short",
+          "closedPnl": "1018.856916",
+          "hash": "0x413e87773b59e74e42b8043bb50aff02011a005cd65d0620e50732c9fa5dc138",
+          "oid": 431983241142,
+          "crossed": true,
+          "fee": "2.412595",
+          "tid": 270479973855920,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2138.2",
+          "sz": "0.1562",
+          "side": "B",
+          "time": 1779140518545,
+          "startPosition": "-69.9092",
+          "dir": "Close Short",
+          "closedPnl": "63.470308",
+          "hash": "0xa734e943da087ce1a8ae043bb50ad30201190029750b9bb34afd9496990c56cc",
+          "oid": 431983185581,
+          "crossed": true,
+          "fee": "0.150294",
+          "tid": 17671523915234,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2138.2",
+          "sz": "1.0528",
+          "side": "B",
+          "time": 1779140518545,
+          "startPosition": "-70.962",
+          "dir": "Close Short",
+          "closedPnl": "427.794752",
+          "hash": "0xa734e943da087ce1a8ae043bb50ad30201190029750b9bb34afd9496990c56cc",
+          "oid": 431983185581,
+          "crossed": true,
+          "fee": "1.012993",
+          "tid": 344301168823304,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2138.2",
+          "sz": "2.0",
+          "side": "B",
+          "time": 1779140518545,
+          "startPosition": "-72.962",
+          "dir": "Close Short",
+          "closedPnl": "812.68",
+          "hash": "0xa734e943da087ce1a8ae043bb50ad30201190029750b9bb34afd9496990c56cc",
+          "oid": 431983185581,
+          "crossed": true,
+          "fee": "1.92438",
+          "tid": 843589263987107,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2138.2",
+          "sz": "2.8604",
+          "side": "B",
+          "time": 1779140518545,
+          "startPosition": "-75.8224",
+          "dir": "Close Short",
+          "closedPnl": "1162.294936",
+          "hash": "0xa734e943da087ce1a8ae043bb50ad30201190029750b9bb34afd9496990c56cc",
+          "oid": 431983185581,
+          "crossed": true,
+          "fee": "2.752248",
+          "tid": 274105664362016,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2138.2",
+          "sz": "2.6193",
+          "side": "B",
+          "time": 1779140518545,
+          "startPosition": "-78.4417",
+          "dir": "Close Short",
+          "closedPnl": "1064.326362",
+          "hash": "0xa734e943da087ce1a8ae043bb50ad30201190029750b9bb34afd9496990c56cc",
+          "oid": 431983185581,
+          "crossed": true,
+          "fee": "2.520264",
+          "tid": 858808274915294,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2138.2",
+          "sz": "1.4908",
+          "side": "B",
+          "time": 1779140515054,
+          "startPosition": "-79.9325",
+          "dir": "Close Short",
+          "closedPnl": "605.771672",
+          "hash": "0xb950d04e8c47f2bfbaca043bb50aa20202920034274b11915d197ba14b4bccaa",
+          "oid": 431983123393,
+          "crossed": true,
+          "fee": "1.434432",
+          "tid": 170586506526505,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2138.2",
+          "sz": "0.01",
+          "side": "B",
+          "time": 1779140511400,
+          "startPosition": "-79.9425",
+          "dir": "Close Short",
+          "closedPnl": "4.0634",
+          "hash": "0x0e2e1339ee0dceed0fa7043bb50a6c02029c001f8900edbfb1f6be8cad01a8d7",
+          "oid": 431983051780,
+          "crossed": true,
+          "fee": "0.009621",
+          "tid": 344493141562369,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2138.2",
+          "sz": "0.01",
+          "side": "B",
+          "time": 1779140508202,
+          "startPosition": "-79.9525",
+          "dir": "Close Short",
+          "closedPnl": "4.0634",
+          "hash": "0x7984b05faef1782b7afe043bb50a3d0201ae004549f496fd1d4d5bb26df55216",
+          "oid": 431982976088,
+          "crossed": true,
+          "fee": "0.009621",
+          "tid": 158140317020808,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2137.6",
+          "sz": "0.01",
+          "side": "B",
+          "time": 1779140504993,
+          "startPosition": "-79.9625",
+          "dir": "Close Short",
+          "closedPnl": "4.0694",
+          "hash": "0x3edb60c8a35fe0764055043bb50a0f02044a00ae3e52ff48e2a40c1b6253ba60",
+          "oid": 431982886754,
+          "crossed": true,
+          "fee": "0.009619",
+          "tid": 313706184683170,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2137.4",
+          "sz": "0.01",
+          "side": "B",
+          "time": 1779140501879,
+          "startPosition": "-79.9725",
+          "dir": "Close Short",
+          "closedPnl": "4.0714",
+          "hash": "0x76c4899420c5f241783e043bb509e1019f00a179bbc911131a8d34e6dfc9cc2c",
+          "oid": 431982822150,
+          "crossed": true,
+          "fee": "0.009618",
+          "tid": 911245112225225,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2137.4",
+          "sz": "0.01",
+          "side": "B",
+          "time": 1779140498824,
+          "startPosition": "-79.9825",
+          "dir": "Close Short",
+          "closedPnl": "4.0714",
+          "hash": "0xafc2e8242054e544b13c043bb509b60202170009bb580416538b9376df58bf2f",
+          "oid": 431982762064,
+          "crossed": true,
+          "fee": "0.009618",
+          "tid": 713332338711225,
+          "feeToken": "USDC",
+          "twapId": null
+        },
+        {
+          "coin": "ETH",
+          "px": "2137.3",
+          "sz": "1.608",
+          "side": "B",
+          "time": 1779140493023,
+          "startPosition": "-81.5905",
+          "dir": "Close Short",
+          "closedPnl": "654.84192",
+          "hash": "0x1862c74ed2613d7119dc043bb5096202018400346d645c43bc2b72a19165175b",
+          "oid": 431982673668,
+          "crossed": true,
+          "fee": "1.54655",
+          "tid": 731812883317598,
+          "feeToken": "USDC",
+          "twapId": null
+        }
+      ]
+    }
+  ]
+}
